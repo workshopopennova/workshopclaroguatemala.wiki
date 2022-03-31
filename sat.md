@@ -23,6 +23,7 @@ Manual de procedimientos del workshop de la solución Red Hat Satellite versión
 <br><a href="sat08">- Entendimiento y Gestión de paquetes de software - día 03</a>
 <br><a href="sat09">- Gestión de vistas día 03</a>
 <br><a href="sat07">- Registro de por lo menos 1 maquina a Red Hat Satellite de forma manual o a través de Activation Key día 03</a>
+<br><a href="sat071">- Dia 04 - Registro de Clientes Satellite</a>
 <br><a href="sat10">- Validación de los reportes sacados por RH Satellite</a>
 <br><a href="sat15">- Realizar por lo menos una tarea automatizada con puppet y/o ansible</a>
 <br><a href="sat14">- Ejemplo de casos de soporte y acceso a la documentación oficial</a>
