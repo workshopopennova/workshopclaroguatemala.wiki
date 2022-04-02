@@ -14,12 +14,16 @@
 Manual de procedimientos del workshop de la solución Red Hat Satellite versión 6.9 sobre plataforma Red Hat Enterprise Linux 7.9
 
 <h2>Tabla de contenidos</h2>
-<br><a href="sat01">- Introduccion a Red Hat Satellite - día 01
-<br><a href="sat02">- Entendimiento y visualización del proceso de instalación - día 01</a>
-<br><a href="sat03">- Navegación por la UI de Red Hat Satellite y conocimiento de sus componentes - día 02</a>
-<br><a href="sat04">- Navegacion por la UI de accees.redhat.com y su integración con RH Satellite - día 02</a>
-<br><a href="sat05">- Entendimiento y Gestión de organizaciones - día 02</a>
-<br><a href="sat06">- Entendimiento y Gestión de usuarios - día 02</a>
+<h3> Sesión 01
+<br><a href="sat01">- Introducción a Red Hat Satellite
+<br><a href="sat02">- Entendimiento y visualización del proceso de instalación</a>
+<br><a href="sat03">- Navegación por la UI de Red Hat Satellite y conocimiento de sus componentes</a>
+<h3> Sesión 02
+<br><a href="sat04">- Navegación por la UI de accees.redhat.com y su integración con RH Satellite</a>
+<br><a href="sat05">- Gestión de organizaciones y ubicaciones</a>
+<br><a href="sat06">- Gestión de usuarios, grupos y roles</a>
+<br><a href="sat06">- Gestión de Manifiestos y repositorios</a>
+<h3> Sesión 03
 <br><a href="sat08">- Entendimiento y Gestión de paquetes de software - día 03</a>
 <br><a href="sat09">- Gestión de vistas día 03</a>
 <br><a href="sat07">- Registro de por lo menos 1 maquina a Red Hat Satellite de forma manual o a través de Activation Key día 03</a>
