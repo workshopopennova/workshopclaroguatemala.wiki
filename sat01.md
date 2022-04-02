@@ -158,3 +158,6 @@ Red Hat Satellite 6 incluye paquetes Puppet compatibles. El programa de instalac
 
 ### **Topología de satélite con cápsula aislada**
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat102.png?raw=true" width="850" height="600"></p>
+
+### **Topología de satélite con manejo de ciclo de vida**
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat104.png?raw=true" width="850" height="600"></p>
