@@ -542,7 +542,7 @@ Instalar paquetes necesarios para su administracion
 [root@satellite ~]# mkdir /mnt/sat610
 [root@satellite ~]# mount /root/sat610.iso /mnt/sat610
 [root@satellite ~]# cd /mnt/sat610; ./install_packages
-[root@satellite ~]# satellite-installer --help
+[root@satellite ~]# satellite-installer --scenario satellite --help
 [root@satellite ~]# satellite-installer --scenario satellite \
 --foreman-initial-admin-username admin \
 --foreman-initial-admin-password redhat
@@ -552,10 +552,10 @@ Ingresar a la url `https://satellite.opennova.pe`
 <br>usuario: **admin**
 <br>password: **redhat**
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat200.png?raw=true" width="800" height="400"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat200-1.PNG?raw=true" width="800" height="400"></p>
 
 Una vez indicada las credenciales podremos logearnos y accesar al dashboard de satellite
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat201.png?raw=true" width="800" height="400"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat201-1.PNG?raw=true" width="800" height="400"></p>
 
 **Instalar software adicional posterior a la instalacion**
 ```
