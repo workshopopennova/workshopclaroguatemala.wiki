@@ -10,13 +10,20 @@
 
 <br>
 
-| Nombre | Correo | Estación | IP | VNC | User |
-| --- | --- | --- | --- | --- | --- | 
-|Ileana Gonzalez  |     | client01  | 192.168.10.181| 192.168.10.181:5901 |  root y developer |
-|Ileana Martinez  |     | client02  | 192.168.10.182|  192.168.10.182:5901 |  root y developer |
-|Pedro Rodriguez    |     | client03  | 192.168.10.183|  192.168.10.183:5901 | root y developer  |
-|Jose Correa     |     | client04  | 192.168.10.184|  192.168.10.184:5901 |  root y developer |
-|Annabelle Quiñones     |     | client05  | 192.168.10.185|  192.168.10.185:5901| root y developer |
-|Raymond Bernard     |     | client06  | 192.168.10.186| 192.168.10.186:5901|  root y developer |
+### **Turno Mañana**
+| Nombre | Correo | Estación | IP |User |
+| --- | --- | --- | --- | --- | 
+|Marioe Quezada  |     | server03  | 192.168.10.173|   root |
+|Oscar Ponce  |     | server04  | 192.168.10.174|   root |
+|Melvin Hernández    |     | server05  | 192.168.10.175|  root|
+|Roberto Lazo     |     | server06  | 192.168.10.176|  root |
+|Dany Perez     |     | server07  | 192.168.10.177|  root|
 
-
+### **Turno Tarde**
+| Nombre | Correo | Estación | IP | User |
+| --- | --- | --- | --- | --- | 
+|Jhonatan Lam  |     | server08  | 192.168.10.178| root |
+|Ary Hernández |     | server09  | 192.168.10.179| root |
+|Luis Rivera    |     | server10  | 192.168.10.180| root|
+|Nelson Flores     |     | server11  | 192.168.10.181|   root |
+|Ronan Sánchez     |     | server12  | 192.168.10.182|root |
