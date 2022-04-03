@@ -663,11 +663,11 @@ Hacer una revision de salud de Red Hat Satellite
 
 **Configurar mensaje personalizado para pagina de Login**
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat202.png?raw=true"width="800" height="400"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat202-1.png?raw=true"width="800" height="400"></p>
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat203.png?raw=true"width="800" height="400"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat203-1.png?raw=true"width="800" height="400"></p>
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat204.png?raw=true"width="800" height="400"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat204-1.png?raw=true"width="800" height="400"></p>
 
 **Resetear el password del Administrador**
 Generar una contraseña aleatoria
@@ -677,8 +677,8 @@ Reset to user: admin, password: zaJxRftxb7Gbvca
 ```
 **Ingresar con el password y cambiar por uno nuevo**
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat205.png?raw=true"width="800" height="400"></p>
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat206.png?raw=true"width="800" height="400"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat205-1.png?raw=true"width="800" height="400"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat206-1.png?raw=true"width="800" height="400"></p>
 
 **Asignar una contraseña nueva**
 ```
