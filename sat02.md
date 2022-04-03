@@ -138,6 +138,75 @@ Es buena idea indicar en el archivo /etc/hosts
 ```
 192.168.0.140 satellite.opennova.pe satellite
 ```
+
+**Particionamiento Red Hat Satellite**
+
+Revisar el particionamiento de instalación del sistema operativo.
+
+```
+[root@satellite ~]# df -h
+Filesystem                       Size  Used Avail Use% Mounted on
+devtmpfs                         5.8G     0  5.8G   0% /dev
+tmpfs                            5.8G     0  5.8G   0% /dev/shm
+tmpfs                            5.8G  8.9M  5.8G   1% /run
+tmpfs                            5.8G     0  5.8G   0% /sys/fs/cgroup
+/dev/mapper/vg_00-root            30G  1.2G   29G   4% /
+/dev/mapper/vg_00-var             10G   92M   10G   1% /var
+/dev/mapper/vg_00-home           5.0G   33M  5.0G   1% /home
+/dev/mapper/vg_00-opt             10G   33M   10G   1% /opt
+/dev/mapper/vg_00-tmp            5.0G   33M  5.0G   1% /tmp
+/dev/mapper/vg_00-var_log         10G   37M   10G   1% /var/log
+/dev/mapper/vg_00-var_log_audit  5.0G   33M  5.0G   1% /var/log/audit
+/dev/mapper/vg_00-var_tmp        5.0G   33M  5.0G   1% /var/tmp
+/dev/sda1                       1014M  150M  865M  15% /boot
+tmpfs                            1.2G     0  1.2G   0% /run/user/0
+
+```
+
+```
+[root@satellite ~]# fdisk -l /dev/sda
+
+Disk /dev/sda: 107.4 GB, 107374182400 bytes, 209715200 sectors
+Units = sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disk label type: dos
+Disk identifier: 0x000d6e2f
+
+   Device Boot      Start         End      Blocks   Id  System
+/dev/sda1   *        2048     2099199     1048576   83  Linux
+/dev/sda2         2099200   186664959    92282880   8e  Linux LVM
+```
+
+Revisar si tenemos disco disponible para el particionamiento de Red Hat Satellite
+```
+[root@satellite ~]# fdisk -l /dev/sdb
+
+Disk /dev/sdb: 274.9 GB, 274877906944 bytes, 536870912 sectors
+Units = sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+```
+
+```
+[root@satellite ~]# pvs;vgs;lvs
+  PV         VG    Fmt  Attr PSize  PFree
+  /dev/sda2  vg_00 lvm2 a--  88.00g 4.00m
+  VG    #PV #LV #SN Attr   VSize  VFree
+  vg_00   1   9   0 wz--n- 88.00g 4.00m
+  LV            VG    Attr       LSize  Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  home          vg_00 -wi-ao----  5.00g
+  opt           vg_00 -wi-ao---- 10.00g
+  root          vg_00 -wi-ao---- 30.00g
+  swap          vg_00 -wi-ao----  8.00g
+  tmp           vg_00 -wi-ao----  5.00g
+  var           vg_00 -wi-ao---- 10.00g
+  var_log       vg_00 -wi-ao---- 10.00g
+  var_log_audit vg_00 -wi-ao----  5.00g
+  var_tmp       vg_00 -wi-ao----  5.00g
+```
+
+
 **Habilitación de conexiones de un cliente a un servidor satélite**
 ```
 [root@satellite ~]# firewall-cmd \
