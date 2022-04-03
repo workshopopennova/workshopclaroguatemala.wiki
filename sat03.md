@@ -19,7 +19,7 @@
 
 # Visualización de la GUI de Red Hat Satellite.(Demostración)
 El Instructor realizara un Tour por la herramienta Red Hat Satellite
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat300.png?raw=true"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat300-1.png?raw=true"></p>
 
 # Laboratorio: Explorando la GUI de Red Hat Satellite.
 Cada participante podrá explorar la GUI de Satellite de manera independiente con la finalidad de reconocer las opciones de la Herramienta.
