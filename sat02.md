@@ -416,6 +416,17 @@ tmpfs                                         1.2G     0  1.2G   0% /run/user/0
 [root@satellite ~]# firewall-cmd --list-all
 ```
 <br>**Instalacion Online**
+
+**Registrarse y asociarse una suscripcion valida
+```
+[root@satellite ~]# subscription-manager register
+Registering to: subscription.rhsm.redhat.com:443/subscription
+Username:
+Password:
+```
+```
+[root@satellite ~]# subscription-manager attach --auto
+```
 **Habilitación de los siguientes repositorios:**
 ```
 [root@satellite ~]# subscription-manager repos --enable=rhel-7-server-rpms \
