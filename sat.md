@@ -11,7 +11,7 @@
 
 <h2>Alcance</h2>
 
-Manual de procedimientos del workshop de la solución Red Hat Satellite versión 6.9 sobre plataforma Red Hat Enterprise Linux 7.9
+Manual de procedimientos del workshop de la solución Red Hat Satellite versión 6.10 sobre plataforma Red Hat Enterprise Linux 7.9
 
 <h2>Tabla de contenidos</h2>
 <h3> Sesión 01
