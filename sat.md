@@ -22,5 +22,5 @@ Manual de procedimientos del workshop de la solución Red Hat Satellite versión
 <br><a href="sat04">- Navegación por la UI de accees.redhat.com y su integración con RH Satellite</a>
 <br><a href="sat05">- Gestión de organizaciones y ubicaciones</a>
 <br><a href="sat06">- Gestión de usuarios, grupos y roles</a>
-<br><a href="sat0601">- Gestión de Manifiestos y repositorios</a>
+<br><a href="sat0601">- Gestión de manifiestos y repositorios</a>
 
