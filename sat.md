@@ -25,6 +25,6 @@ Manual de procedimientos del workshop de la solución Red Hat Satellite versión
 <br><a href="sat0601">- Gestión de Manifiestos y repositorios</a>
 <h3> Sesión 03
 <br><a href="sat08">- Entendimiento y Gestión de paquetes de software</a>
-<br><a href="sat09">- Gestión de vistas día 03</a>
+<br><a href="sat09">- Gestión de vistas</a>
 <h3> Sesión 04
 <br><a href="sat701">- Registro de Clientes Satellite</a>
