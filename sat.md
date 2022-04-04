@@ -2,7 +2,7 @@
 </p>
 <h1 align="center">Red Hat Satellite</h1>
 <p align="center">
-<br>Workshop elaborado para el cliente Claro Puerto Rico
+<br>Workshop elaborado para el cliente Claro Guatemala
   <br><a href="https://www.redhat.com"><strong>Red Hat</strong></a>
   <br>
   <br>
