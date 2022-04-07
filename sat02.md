@@ -340,7 +340,7 @@ log      =internal log           bsize=4096   blocks=29440, version=2
 realtime =none                   extsz=4096   blocks=0, rtextents=0
 ```
 ```
-[root@satellite ~]# mkdir -p mkdir -p /var/lib/qpidd /var/lib/pulp /var/opt/rh/rh-postgresql12
+[root@satellite ~]# mkdir -p /var/lib/qpidd /var/lib/pulp /var/opt/rh/rh-postgresql12
 ```
 ```
 [root@satellite ~]# blkid
