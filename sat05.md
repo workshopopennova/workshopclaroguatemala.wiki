@@ -227,7 +227,7 @@ Service Levels:
 <br>Label: **apps**
 <br>
 <br>**Crear una Ubicación con los siguiente datos:**
-<br>Nombre: **Panamá**
+<br>Nombre: **Panama**
 <br>Descripción: **'Sede Principal'**
 <br>**Asociar la Ubicación Panamá a la Organización Aplicaciones**
 <br>
