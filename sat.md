@@ -23,6 +23,6 @@ Manual de procedimientos del workshop de la solución Red Hat Satellite versión
 <br><a href="sat05">- Gestión de organizaciones y ubicaciones</a>
 <br><a href="sat06">- Gestión de usuarios, grupos y roles</a>
 <br><a href="sat0601">- Gestión de manifiestos y repositorios</a>
-<h3> Sesión 02
+<h3> Sesión 03
 <br><a href="sat08">- Gestión de Contenido</a>
 <br><a href="sat09">- Gestión de Ciclo de vida</a>
