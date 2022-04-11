@@ -481,8 +481,11 @@ ID  | RESOURCE TYPE   | SEARCH | UNLIMITED? | OVERRIDE? | ROLE            | PERM
 321 | (Miscellaneous) | none   | yes        | no        | Database Admins | access_dashboard
 ----|-----------------|--------|------------|-----------|-----------------|-----------------
 ```
-
-Asignar el rol 'Database Admins' al usuari 'dbasuser'
+Crear el usuario 'dbasuser'
+```
+[root@satellite ~]# hammer user create --login dbasuser --auth-source 'Internal' --mail dbasuser@opennova.pe --password redhat
+```
+Asignar el rol 'Database Admins' al usuario 'dbasuser'
 ```
 [root@satellite ~]# hammer user add-role --role 'Database Admins' --login 'dbasuser'
 ```
