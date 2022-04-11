@@ -233,4 +233,4 @@ Visualizar el estado de la sincronizacion de los productos
 <br> Borrar el cliente asignado de la pagina de Host de contenido y luego aplicar los comandos subscription-manager para des-registrar u registrar el host de contenido con la nueva llave. Adicionalemente deberá instalar el paquete java-1.8.0-ibm, este deberá poder instalarse sin errores.
 <br>
 <br>**5. Crear un plan de sincronizacion llamado "CustomX Sync Plan" como se indica en la demostración, utilizar el procedimiento como referencia**
-<br> Asociar el producto "CustomX Java" y deberá ejecutarse todos los viernes a las 11:45 pm.
+<br> Asociar el producto "CustomX Java" y deberá ejecutarse todos los viernes a las 11:45 pm. ( Puede usar este valor en el cron personalizado 45 11 * * 5)
