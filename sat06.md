@@ -240,7 +240,7 @@ Successfully logged in as 'admin'.
 ```
 Crear el grupo de usuario dba_admins con los datos que se muestran en la siguiente salida.
 ```
-[root@satellite ~]# hammer user-group create --name dba_admins --organization "Default Organization" --location "Default Location" --admin true --users andy.reyes
+[root@satellite ~]# hammer user-group create --name dba_admins ---admin true --users andy.reyes
 User group [dba_admins] created.
 ```
 Listar los grupos de usuario para validar
