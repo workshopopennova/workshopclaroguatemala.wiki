@@ -11,19 +11,19 @@
 <br>
 
 ### **Turno Mañana**
-| Nombre | Satellite User | Estación | IP |User |
+| Nombre | Satellite User | Estación | IP |User | 
 | --- | --- | --- | --- | --- | 
-|Marioe Quezada  |   mquezada  | server03  | 192.168.10.173|   root |
-|Oscar Ponce  |  oponce   | server04  | 192.168.10.174|   root |
-|Melvin Hernández    | mhernandez    | server05  | 192.168.10.175|  root|
-|Roberto Lazo     |  rlazo   | server06  | 192.168.10.176|  root |
-|Dany Perez     |   dperez  | server07  | 192.168.10.177|  root|
+|Marioe Quezada  |   mquezada  | client03  | 192.168.10.193|   root |
+|Oscar Ponce  |  oponce   | client04  | 192.168.10.194|   root |
+|Melvin Hernández    | mhernandez    | client05  | 192.168.10.195|  root|
+|Roberto Lazo     |  rlazo   | client06  | 192.168.10.196|  root |
+|Dany Perez     |   dperez  | client07  | 192.168.10.197|  root|
 
 ### **Turno Tarde**
 | Nombre | Satellite User | Estación | IP | User |
 | --- | --- | --- | --- | --- | 
-|Jhonatan Lam  |  jlam   | server08  | 192.168.10.178| root |
-|Ary Hernández |  ahernandez   | server09  | 192.168.10.179| root |
-|Luis Rivera    |  lrivera   | server10  | 192.168.10.180| root|
-|Nelson Flores     |  fnelson   | server11  | 192.168.10.181|   root |
-|Ronan Sánchez     |   jsanchez  | server12  | 192.168.10.182|root |
+|Jhonatan Lam  |  jlam   | client08  | 192.168.10.198| root |
+|Ary Hernández |  ahernandez   | client09  | 192.168.10.199| root |
+|Luis Rivera    |  lrivera   | client10  | 192.168.10.200| root|
+|Nelson Flores     |  fnelson   | client11  | 192.168.10.201|   root |
+|Ronan Sánchez     |   jsanchez  | client12  | 192.168.10.202|root |
