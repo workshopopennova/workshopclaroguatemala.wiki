@@ -127,11 +127,22 @@ Asegurarse que los repositorios correctos estén habilitados
        ActivationKey Name: **AK_BASE_RHEL8_PROD_USER_X**.<br>
        En ambiente seleccionar: **ProduccionX**<br>
        Vista de Contenido: **BaseX**<br>
-       Tab de suscripciones: **Agregarle una Suscripcion disponible**<br>
+       Tab de suscripciones: **Asegurarse que la opción de auto-attach si este habilitada**<br>
        Tab de Juego de repositorios: **Habilitar los repositorios correspondientes**<br>
        Finalmente Registrar el cliente correspondiente utilizando la llave de activación creada: <br>
        **subscription-manager register --org="Opennova" --activationkey="AK_BASE_RHEL8_PROD_USER_X"**<br>
        verificar que dispone de los repositorios configurados en la vista de contenido. Pruebe instalar el paquete **zsh**.
+
+Nota: Para des-registrar un cliente hacerlo de la opción Host > Content Host, seleccionar su cliente y en la parte superior derecha en la opción de selección darle delete.
+
+En el terminal del cliente ejecutar:
+```
+[root@client01 ~]# subscription-manager unregister
+[root@client01 ~]# subscription-manager clean
+[root@client01 ~]# yum clean all
+```
+Luego utilizar su llave de activación nueva y validar que su cliente este registrado correctamente dentro de Host > Content Host
+
 <br>
 
 
