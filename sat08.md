@@ -150,6 +150,12 @@ En el sistema operativo cliente ejecutar los siguientes comandos
 [root@client01 ~]# yum localinstall katello-ca-consumer-latest.noarch.rpm
 [root@client01 ~]# subscription-manager register --org="Default_Organization" --activationkey="rhel8"
 ```
+NOTA: En caso que no suscriba correctamente el recurso ejecutar el siguiente comando:
+```
+[root@client01 ~]# subscription-manager attach --auto
+[root@client01 ~]# yum repolist
+```
+
 
 Una vez registrado consultar los repositorios disponibles
 ```
