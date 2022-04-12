@@ -146,7 +146,7 @@ En el sistema operativo cliente ejecutar los siguientes comandos
 [root@client01 ~]# subscription-manager unregister
 [root@client01 ~]# subscription-manager clean
 [root@client01 ~]# yum clean all
-[root@client01 ~]# wget http://satellite.opennova.pe/pub/katello-ca-consumer-latest.noarch.rpm
+[root@client01 ~]# curl -O http://satellite.opennova.pe/pub/katello-ca-consumer-latest.noarch.rpm
 [root@client01 ~]# yum localinstall katello-ca-consumer-latest.noarch.rpm
 [root@client01 ~]# subscription-manager register --org="Default_Organization" --activationkey="rhel8"
 ```
