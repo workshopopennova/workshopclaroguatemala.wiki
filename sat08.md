@@ -94,6 +94,8 @@ Verificar que el contenido de la credencial se haya creado de manera satisfactor
 
 # Creación de contenido de productos personalizado. (Demostrativo)
 
+Para esta seccion utilizar el **ftp://classroom.opennova.pe/custom_channel/** donde encontraremos los recursos necesarios para la unidad.
+
 **Content > Product** 
 En la pagina de Productos dar click al boton **Crear Product**
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat814.png?raw=true"width="800" height="400"></p>
@@ -220,6 +222,8 @@ Visualizar el estado de la sincronizacion de los productos
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat837.png?raw=true"width="800" height="400"></p>
 
 # Laboratorio de la Unidad: 
+**NOTA: Utilizar el recurso ftp://classroom.opennova.pe/custom_channel/ o ftp://192.168.10.124/custom_channel/ ahi encontrara la llave GPG y los paquetes de java IBM**
+
 <br>**1. Crear una credencial de nombre "CustomX GPG KEY" como se indica en la demostración, utilizar el procedimiento como referencia**
 <br> La llave gpg la podrá descargar del recurso compartido.
 <br>
