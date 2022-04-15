@@ -1,31 +1,29 @@
-<h1>Realizar por lo menos una tarea automatizada con puppet y/o ansible</h1>
-
+<h1>Gestión de ejecución remota vía Red Hat Satellite</h1>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat100.png?raw=true"></p>
 <p>
 <strong>Meta:</strong>
-<br>Conocer las herramientas de automatización de Satellite
+<br>- Entendimiento de la gestión de ejecución remota vía Red Hat Satellite.
 </p>
 <p>
 <strong>Objetivos:</strong>
-<br>- Automatizar operaciones con puppet
-<br>- Automatizar operaciones con ansible
+<br>- Identificación y administración de opciones de ejecución remota en Red Hat Satellite (Demostración)
 </p>
 <p>
 <strong>Secciones:</strong>
-<br>- Gestión de operaciones
+<br>- Pre-requisitos para utilizar ejecución remota en Red Hat Satellite. (Demostrativo)
+<br>- Ejecución de comandos remotos vía comandos SSH. (Demostrativo)
+<br>- Ejecución de comandos remotos vía comandos Ansible . (Demostrativo)
+<br>- Ejecución de comandos remotos utilizando bash shell scripting. (Demostrativo)
+<br>- Laboratorio: Crear repositorio personalizado con llave de contenido personalizada y plan de sincronizacion programado de canal base.
 </p>
 <p>
 <strong>Laboratorios:</strong>
-<br><strong>- Registrar un sistema RHEL a la plataforma Satellite</strong>
-<br><strong>- Instalar un paquete vía Satellite</strong>
-<br><strong>- Registrar clases de puppet</strong>
-<br><strong>- Registrar clientes de puppet</strong>
-<br><strong>- Configuración de parámetros de CHRONY con puppet</strong>
-
+</p>
 </p>
 
 <strong>Requisitos:</strong>
-<br><strong>- Satellite</strong>
-<br><strong>- RHEL client</strong>
+<br><strong>- Contar con cliente Red Hat Enterprise Linux Registrado a Satellite</strong>
+
 
 <h3><br><strong>## Registrar un sistema RHEL a la plataforma Satellite</strong></h3>
 
