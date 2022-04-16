@@ -27,6 +27,6 @@ Manual de procedimientos del workshop de la solución Red Hat Satellite versión
 <br><a href="sat08">- Gestión de Contenido</a>
 <br><a href="sat09">- Gestión de Ciclo de vida</a>
 <h3> Sesión 04
-<br><a href="sat701">- Gestión de Contenido</a>
-<br><a href="sat702">- Gestión de Ciclo de vida</a>
+<br><a href="sat701">- Registrando Hosts de contenido</a>
+<br><a href="sat702">- Gestión de paqueteria de software</a>
 
