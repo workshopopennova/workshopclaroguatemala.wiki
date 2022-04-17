@@ -103,21 +103,31 @@ Se importa las clases del modulo en el ambiente producción en la seccion CONFIG
 
 Se habilita la customización de parámetros de la clase chrony y la infraestructura que lista para que pueda enviar la configuración en el siguiente laboratorio
 
-<h3><br><strong>## Registrar clientes de puppet</strong></h3>
+## Registrar clientes de puppet
 
-Para la ejecución de las tareas de puppet primero se debe registrar el cliente de puppet en el servidor cliente de satellite, para ello primero validamos que el cliente tenga el repositorio de `satellite-tools-6.7-for-rhel-8-x86_64-rpms` con 
-<br>`# yum repolist`
+Para la ejecución de las tareas de puppet primero se debe registrar el cliente de puppet en el servidor cliente de satellite, para ello primero validamos que el cliente tenga el repositorio de `satellite-tools-6.10-for-rhel-8-x86_64-rpms` con 
+```
+# yum repolist
+```
 
-Luego instalamos el cliente con
-<br>`# yum install -y puppet`
+De ser necesario instalamos el agente de puppet
+```
+# yum install -y puppet
+```
 
 Ahora modificamos el archivo de configuración `/etc/puppetlabs/puppet/puppet.conf` para que incluya la linea
-<br>`server=satellite.opennova.pe`
+```
+server=satellite.opennova.pe
+```
 
 Validamos la configuración del cliente
-<br>`# puppet agent --test --noop`
+```
+# puppet agent --test --noop
+Couldn't fetch certificate from CA server; you might still need to sign this agent's certificate (client02.opennova.pe).
+Exiting now because the waitforcert setting is set to 0.
+```
 
-Se creo una petición de certificado digital pero esta pendiente de aprobación, para ello vamos a la sección de Infraestructura > Proxis inteligentes y seleccionamos el servidor satellite
+Se creo una petición de certificado digital pero esta pendiente de aprobación, para ello vamos a la sección de INFRAESTRUCTURAS > CAPSULAS y seleccionamos el servidor satellite
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1502.png?raw=true"></p>
 
 En la sección de CA Puppet se vera una alerta de certificado, ingresamos
@@ -127,11 +137,12 @@ Buscamos nuestro cliente de satellite y le damos registrar
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1504.png?raw=true"></p>
 
 Validamos de nuevo el cliente y verificamos que no aparezcan errores (ejecutar 2 veces)
-<br>`# puppet agent --test --noop`
+```# puppet agent --test --noop
+```
 
 Notamos que el cliente esta registrado en el ambiente Produccion y no hay operaciones por validar, se encuentra listo para enviar la configuración deseada
 
-<h3><br><strong>## Configuración de parámetros de CHRONY con puppet</strong></h3>
+## Configuración de parámetros de CHRONY con puppet
 
 Con el cliente listo y la clase de puppet habilitada por el instructor podemos crear nuestro grupo de configuración personalizado para enviar parámetros de configuración del servidor NTP/CHRONY, el objetivo de crear un grupo de configuración es segmentar la cantidad de servidores que requieren esa configuración especifica, el primer paso es ir a la sección Configurar > Grupos de configuración y creamos un grupo nuevo
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1505.png?raw=true"></p>
