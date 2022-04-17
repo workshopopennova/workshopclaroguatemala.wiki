@@ -192,7 +192,7 @@ server 192.168.10.120 iburst
 ## Laboratorio 01</strong></h3>
 <br>- Con lo aprendido sobre clases de puppet implemente un nuevo grupo llamado CONFIG-<strong>Nro de Alumno</strong>-CHRONYD el cual debera permitir la customizacion del servicio chrony en el cliente
 <br>- Active el cliente puppet de su cliente RHEL8 para que reciba configuraciones del servidor satellite.opennova.pe
-<br>- Envie los parametros de servidor ntp <strong>192.168.10.120<strong> y el servicio habilitado
+<br>- Envie los parametros de servidor ntp <strong>192.168.10.120</strong> y el servicio habilitado
 <br>- El instructor ya habilito la clase chrony para que pueda ejecutar la configuración
 
 
