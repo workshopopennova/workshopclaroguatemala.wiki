@@ -200,7 +200,8 @@ server 192.168.10.120 iburst
 <br>- Con lo aprendido sobre clases de puppet implemente un nuevo grupo llamado CONFIG-<strong>Nro de Alumno</strong>-TUNED el cual implementara el perfil de afinamiento del sistema orientado a servicios de redes
 <br>- El paquete tuned ya viene implementado en los RHEL8, no necesita instalarlo
 <br>- El comando para listar los perfiles disponibles es <strong>tuned-adm list</strong> y el comando para validar el perfil actual es  <strong>tuned-adm active</strong>
-<br>- El instructor ya habilito la clase tuned para que pueda ejecutar la configuración
+<br>- El instructor ya habilito la clase tuned y el parametro profile para que pueda ejecutar la configuración
+<br>- Valide su CONFIG-GROUP modficando el perfil de tuned de virtual-guest a throughput-performance
 <br>- Como apoyo al alumno, se documento la solucion del laboratio al final del capitulo
 
 
