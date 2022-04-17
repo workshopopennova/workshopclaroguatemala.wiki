@@ -88,7 +88,7 @@ Tampoco esta configurado con algun servidor que provea la hora
 
 Satellite nos ayuda a instalar el paquete y para la configuracion de los sistema nos apoyaremos en puppet.
 
-<h3><br><strong>## Registrar clases de puppet(Solo el instructor)</strong></h3>
+## Registrar clases de puppet(Solo el instructor)
 
 Las clases de puppet a través de los módulos de puppet facilitan la configuración de servicios a través del uso de parámetros, estos modulos pueden ser cargados por la linea de comandos o por entorno gráfico, a continuación el instructor cargara el modulo de puppet CHRONY para los siguientes laboratorios
 
@@ -98,7 +98,7 @@ Para buscar modulos relacionados con el servicio chrony
 Una vez identificado el modulo lo instalamos con
 <br>`# puppet module install aboe-chrony`
 
-Se importa las clases del modulo en el ambiente producción
+Se importa las clases del modulo en el ambiente producción en la seccion CONFIGURE > PUPPET > ENVIRONMENT
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1501.png?raw=true"></p>
 
 Se habilita la customización de parámetros de la clase chrony y la infraestructura que lista para que pueda enviar la configuración en el siguiente laboratorio
