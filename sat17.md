@@ -205,16 +205,17 @@ server 192.168.10.120 iburst
 <br>- Como apoyo al alumno, se documento la solucion del laboratio al final del capitulo
 
 
-<h3><strong>## Ejercicio propuesto 02</strong></h3>
+## Laboratorio 03 (Opcional)
 El auditor de la empresa considera que el login via SSH con el usuario ROOT es inseguro sugiere deshabilitar esa caracteristica en los servidores, utilizando lo aprendido realice las siguientes operaciones en secuencia:
 
 <br>- Cree un usuario personal en su sistema cliente
-<br>- Cree un nuevo grupo de configuración llamado <strong>Nro de Alumno</strong>-SSH
+<br>- Cree un nuevo grupo de configuración llamado CONFIG-<strong>Nro de Alumno</strong>-SSHD y habilite la clase sshd:sshd_config
+<br>- Configure su cliente RHEL8 para que use el parametro de permitrootlogin en <strong>no</strong>
 <br>- Habilite la política de seguridad que bloquea el acceso ssh para el usuario root, validelo con un intento de conexión con root
 <br>- Loguese con su usuario personal y realice el cambio a root con el comando <strong>su - root</strong>
-<br>- Modifique la política para que vuelva a permitir el acceso remoto ssh para root y certifique la politica para responder al informe de auditoria
-<br>- El instructor ya habilito la clase sshd_config para que pueda modificar la configuración del archivo /etc/ssh/sshd_config 
-
+<br>- Modifique el parametro de permitrootlogin a <strong>yes<strong> vuelva a permitir el acceso remoto ssh para root y certifique la politica para responder al informe de auditoria
+<br>- El instructor ya habilito la clase sshd_config y el parametro para que pueda modificar la configuración del archivo /etc/ssh/sshd_config 
+<br>- Como apoyo al alumno, se documento la solucion del laboratio al final del capitulo
 
 
 ## Solucion del Laboratorio 02
@@ -246,6 +247,39 @@ Para verificar los perfiles de tuned disponible usamos
 
 Realice algunas modificaciones al perfil de tuned y ejecutelo inmediatamente con el comando
 <br>`# puppet agent --test `
+
+## Solucion del Laboratorio 03
+
+Creamos el usuario remote
+``
+# useradd remote
+```
+
+Cambiamos la clave de remote
+```
+# passwd remote
+```
+
+Creamos un nuevo grupo de configuracion 
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/puppet01.png?raw=true"></p>
+
+Nombramos el grupo de configuracion y añadimos la clase de ssh:sshd_config
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/puppet07.png?raw=true"></p>
+
+Editamos el cliente
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/puppet03.png?raw=true"></p>
+
+Agregamos el grupo de configuracion al cliente
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/puppet08.png?raw=true"></p>
+
+Modificamos el parametro de acceso remoto como root de yes a no
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/puppet09.png?raw=true"></p>
+
+Aplicamos los cambios en el sistema cliente
+<br>`# puppet agent --test `
+
+Intentemos crear una nueva session SSH con el usuario root, en caso de no poder crearla el ejercicio es correcto, podemos regresar a la configuracion ingresar al servidor con el usuario remote
+
 
 
 
