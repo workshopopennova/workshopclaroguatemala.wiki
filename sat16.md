@@ -1,18 +1,18 @@
-<h1>Gestión de ejecución remota vía Red Hat Satellite</h1>
+<h1>Gestión de ejecución remota con ansible vía Red Hat Satellite</h1>
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat100.png?raw=true"></p>
 <p>
 <strong>Meta:</strong>
-<br>- Entendimiento de la gestión de ejecución remota vía Red Hat Satellite.
+<br>- Entendimiento de la gestión de ejecución remota con ansible vía Red Hat Satellite.
 </p>
 <p>
 <strong>Objetivos:</strong>
-<br>- Identificación y administración de opciones de ejecución remota en Red Hat Satellite (Demostración)
+<br>- Identificación y administración de opciones de ejecución remota con ansible en Red Hat Satellite (Demostración)
 </p>
 <p>
 <strong>Secciones:</strong>
 <br>- Ejecución de comandos remotos vía ansible playbooks. (Demostrativo)
 <br>- Ejecución de comandos remotos vía ansible roles. (Demostrativo)
-<br>- Laboratorio: Crear repositorio personalizado con llave de contenido personalizada y plan de sincronizacion programado de canal base.
+<br>- Laboratorio: Ejecución de tareas remotas con ansible playbooks y ansible roles
 </p>
 <p>
 <strong>Laboratorios:</strong>
