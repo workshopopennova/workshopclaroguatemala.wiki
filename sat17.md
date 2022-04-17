@@ -213,7 +213,7 @@ El auditor de la empresa considera que el login via SSH con el usuario ROOT es i
 <br>- Configure su cliente RHEL8 para que use el parametro de permitrootlogin en <strong>no</strong>
 <br>- Habilite la política de seguridad que bloquea el acceso ssh para el usuario root, validelo con un intento de conexión con root
 <br>- Loguese con su usuario personal y realice el cambio a root con el comando <strong>su - root</strong>
-<br>- Modifique el parametro de permitrootlogin a <strong>yes<strong> vuelva a permitir el acceso remoto ssh para root y certifique la politica para responder al informe de auditoria
+<br>- Vuelva a permitir el acceso ssh a su cliente con el parametro <strong>yes</strong>
 <br>- El instructor ya habilito la clase sshd_config y el parametro para que pueda modificar la configuración del archivo /etc/ssh/sshd_config 
 <br>- Como apoyo al alumno, se documento la solucion del laboratio al final del capitulo
 
