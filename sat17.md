@@ -208,7 +208,7 @@ server 192.168.10.120 iburst
 ## Laboratorio 03 (Opcional)
 El auditor de la empresa considera que el login via SSH con el usuario ROOT es inseguro sugiere deshabilitar esa caracteristica en los servidores, utilizando lo aprendido realice las siguientes operaciones en secuencia:
 
-<br>- Cree un usuario personal en su sistema cliente
+<br>- Cree un usuario personal en su sistema cliente llamado <strong>remote</strong> y aplique una constraseña segura
 <br>- Cree un nuevo grupo de configuración llamado CONFIG-<strong>Nro de Alumno</strong>-SSHD y habilite la clase sshd:sshd_config
 <br>- Configure su cliente RHEL8 para que use el parametro de permitrootlogin en <strong>no</strong>
 <br>- Habilite la política de seguridad que bloquea el acceso ssh para el usuario root, validelo con un intento de conexión con root
