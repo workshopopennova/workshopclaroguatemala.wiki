@@ -19,7 +19,7 @@
 </p>
 </p>
 
-### Ejecución de comandos remotos vía ansible playbooks. (Demostrativo) 
+## Ejecución de comandos remotos vía ansible playbooks. (Demostrativo) 
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1035.png?raw=true">
 
@@ -51,7 +51,7 @@
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1049.png?raw=true">
 
-### Ejecución de comandos remotos vía ansible roles. (Demostrativo)
+## Ejecución de comandos remotos vía ansible roles. (Demostrativo)
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1050.png?raw=true">
 
