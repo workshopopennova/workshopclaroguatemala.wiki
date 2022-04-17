@@ -51,8 +51,10 @@ De ser necesario, instalamos los agentes de katello
 
 La plataforma de satellite permite instalar un paquete a los clientes registrados, intentemos instalar el paquete CHRONY al cliente satellite, antes de iniciar la instalación ingrese al terminal del cliente satellite y valide que no tenga el rpm de chrony instalado
 
-<br>`# rpm -q chrony`
-<br>`package chrony is not installed`
+```
+# rpm -q chrony
+package chrony is not installed
+```
 
 Ingresamos al cliente en la sección de Hosts > Hosts de contenido y seleccionamos el cliente
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1512.png?raw=true"></p>
@@ -67,13 +69,22 @@ Esperamos que la tarea termine de ejecutar con exito
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1515.png?raw=true"></p>
 
 Volvemos a ejecutar el comando de verificación en el cliente
-<br>`# rpm -q chrony`
+```
+# rpm -q chrony
+chrony-4.1-1.el8.x86_64
+```
 
 Ahora el paquete esta instalado sin embargo el servicio no esta activo
-<br>`# systemctl status chronyd`
+```
+# systemctl status chronyd
+   Active: inactive (dead)
+```
 
 Tampoco esta configurado con algun servidor que provea la hora
-<br>`# cat /etc/chrony.conf | grep server`
+```
+# cat /etc/chrony.conf | grep server
+# Use public servers from the pool.ntp.org project.
+```
 
 Satellite nos ayuda a instalar el paquete y para la configuracion de los sistema nos apoyaremos en puppet.
 
