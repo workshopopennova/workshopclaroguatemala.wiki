@@ -251,7 +251,7 @@ Realice algunas modificaciones al perfil de tuned y ejecutelo inmediatamente con
 ## Solucion del Laboratorio 03
 
 Creamos el usuario remote
-``
+```
 # useradd remote
 ```
 
