@@ -1,95 +1,110 @@
-<h1>Actualización de un sistema cliente</h1>
-
+<h1>Gestión de ejecución remota vía Red Hat Satellite</h1>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat100.png?raw=true"></p>
 <p>
 <strong>Meta:</strong>
-<br>Conocer el flujo de actualización de un sistema cliente
+<br>- Entendimiento de la gestión de ejecución remota vía Red Hat Satellite.
 </p>
 <p>
 <strong>Objetivos:</strong>
-<br>- Registar un sistema RHEL cliente
-<br>- Aplicar actualizaciones del sistema RHEL cliente
+<br>- Identificación y administración de opciones de ejecución remota en Red Hat Satellite (Demostración)
 </p>
 <p>
 <strong>Secciones:</strong>
-<br>- Gestión de clientes de satellite
+<br>- Ejecución de comandos remotos vía ansible playbooks. (Demostrativo)
+<br>- Ejecución de comandos remotos vía ansible roles. (Demostrativo)
+<br>- Laboratorio: Crear repositorio personalizado con llave de contenido personalizada y plan de sincronizacion programado de canal base.
 </p>
 <p>
 <strong>Laboratorios:</strong>
-<br><strong>- Registrar un sistema RHEL a la plataforma Satellite</strong>
-<br><strong>- Gestión de actualizaciones de un sistema cliente</strong>
-<br><strong>- Ejercicio propuesto 01</strong>
-<br><strong>- Ejercicio propuesto 02</strong>
-<br><strong>- Ejercicio propuesto 03</strong>
+</p>
 </p>
 
-<strong>Requisitos:</strong>
-<br><strong>- Satellite</strong>
-<br><strong>- RHEL client</strong>
+### Ejecución de comandos remotos vía ansible playbooks. (Demostrativo) 
 
-<h3><br><strong>## Registrar un sistema RHEL a la plataforma Satellite</strong></h3>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1035.png?raw=true">
 
-Desde la linea de comandos descargamos los requisitos para registrar el sistema cliente
-<br>`# curl --insecure --output katello-ca-consumer-latest.noarch.rpm https://satellite.opennova.pe/pub/katello-ca-consumer-latest.noarch.rpm`
-<br>`# yum localinstall katello-ca-consumer-latest.noarch.rpm`
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1036.png?raw=true">
 
-Registramos el sistema usando el Activation Key `rhel8` que ya fue creador por el administrador
-<br>`# subscription-manager register --org="OpenNova" --activationkey="rhel8" --force`
-<br>`# subscription-manager attach --auto`
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1037.png?raw=true">
 
-Debera validar que tenga al menos 3 repostorios: Base, AppStream y Tools de Satellite con el comando
-<br>`# yum repolist`
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1038.png?raw=true">
 
-En caso de no tener los repositorios activados, hacerlo manualmente con:
-<br>`# subscription-manager repos --enable=rhel-8-for-x86_64-appstream-rpms`
-<br>`# subscription-manager repos --enable=rhel-8-for-x86_64-baseos-rpms`
-<br>`# subscription-manager repos --enable=satellite-tools-6.7-for-rhel-8-x86_64-rpms`
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1039.png?raw=true">
 
-Instalamos los agentes de katello
-<br>`# yum -y install katello-host-tools`
-<br>`# yum -y install katello-host-tools-tracer`
-<br>`# yum -y install katello-agent`
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1040.png?raw=true">
 
-<h3><br><strong>## Gestión de actualizaciones de un sistema cliente</strong></h3>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1041.png?raw=true">
 
-Validamos la cantidad de erratas descubiertas en el servidor, tome nota de estos datos
-<br>`# yum list-security`
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1042.png?raw=true">
 
-Si queremos validar el detalle de esas actualizaciones usamos
-<br>`# yum list-security info`
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1043.png?raw=true">
 
-Seleccionamos una actualizacion del tipo bugfix para corregirlas
-<br>`# yum update --advisory=RHBA-2020:3009`
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1044.png?raw=true">
 
-Vuelva a validar la cantidad de erratas descubiertas en el servidor y compare con el dato anterior
-<br>`# yum list-security`
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1045.png?raw=true">
 
-Este mismo procedimiento puede ser realizado con la interface gráfica, logueese en la plataforma y en Hosts de contenido busque su sistema cliente
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1601.png?raw=true"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1046.png?raw=true">
 
-En el TAB de Errata busque una actualización que considere critica para el sistema, tome nota del codigo
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1602.png?raw=true"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1047.png?raw=true">
 
-Seleccione la actualización y aplíquela
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1603.png?raw=true"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1048.png?raw=true">
 
-Espere que que termine de actualizarse, vuelva a examinar el servidor y busque si la actualizacion aun esta por aplicar
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1604.png?raw=true"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1049.png?raw=true">
 
+### Ejecución de comandos remotos vía ansible roles. (Demostrativo)
 
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1050.png?raw=true">
 
-<h3><br><strong>Ejercicio propuesto 01:</strong></h3>
-Haga un análisis del kernel instalado  y proponga una actualización con sustento para luego ejecutarla
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1051.png?raw=true">
 
-<br><h3><strong>Ejercicio propuesto 02:</strong></h3>
-El desarrollador de la pagina web requiere gestionar el contenido del portal, por ello le pide instalar el siguiente RPM desde el servidor FTP del salón, instalelo con el comando:
-<br>`# yum install git-2.18.2-1.el8_1.x86_64`
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1052.png?raw=true">
 
-Por linea de comandos intente hacer un análisis y proponga la actualización de ser necesario
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1053.png?raw=true">
 
-<br><h3><strong>Ejercicio prepuesto 03:</strong></h3>
-El mismo desarrallador ahora requiere contar con librerías del navegador firefox, por ello le pide instalar el paquete desde el recurso FTP con el comando
-<br>`# yum install firefox-68.6.0-1.el8_1.x86_64`
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1054.png?raw=true">
 
-Por interface gráfica intente hacer un análisis y proponga la actualización de ser necesario
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1055.png?raw=true">
 
-<p><br><a href="sat">volver</a></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1056.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1057.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1058.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1059.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1060.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1061.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1062.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1063.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1064.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1065.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1066.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1067.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1068.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1069.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1070.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1071.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1072.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1073.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1074.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1075.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1076.png?raw=true">
+
+### Laboratorio
