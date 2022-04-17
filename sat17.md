@@ -7,7 +7,6 @@
 <p>
 <strong>Objetivos:</strong>
 <br>- Automatizar operaciones con puppet
-<br>- Automatizar operaciones con ansible
 </p>
 <p>
 <strong>Secciones:</strong>
@@ -27,16 +26,8 @@
 <br><strong>- Satellite</strong>
 <br><strong>- RHEL client</strong>
 
-<h3><br><strong>## Registrar un sistema RHEL a la plataforma Satellite</strong></h3>
-
-Desde la linea de comandos descargamos los requisitos para registrar el sistema cliente
-<br>`# curl --insecure --output katello-ca-consumer-latest.noarch.rpm https://satellite.opennova.pe/pub/katello-ca-consumer-latest.noarch.rpm`
-<br>`# yum localinstall katello-ca-consumer-latest.noarch.rpm`
-
-Registramos el sistema usando el Activation Key `rhel8` que ya fue creador por el administrador
-<br>`# subscription-manager register --org="Default_Organization" --activationkey="rhel8"`
-
-Debera validar que tenga al menos 3 repostorios: Base, AppStream y Tools de Satellite con el comando
+## Instalacion del agente de puppet
+El equipo al cual quisieramos registrar el agente de puppet, debera estar registrado primero en la plataforma de Satellite, por ello debemos verificar que cuente al menos con los repositorios de sistema operativo y satellite-tools
 <br>`# yum repolist`
 
 En caso de no tener los repositorios activados, hacerlo manualmente con:
