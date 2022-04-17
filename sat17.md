@@ -133,7 +133,7 @@ Se creo una petición de certificado digital pero esta pendiente de aprobación,
 En la sección de CA Puppet se vera una alerta de certificado, ingresamos
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1503.png?raw=true"></p>
 
-Buscamos nuestro cliente de satellite y le damos registrar
+Buscamos nuestro cliente de satellite y le damos registrar/firmar
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1504.png?raw=true"></p>
 
 Validamos de nuevo el cliente y verificamos que no aparezcan errores (ejecutar 2 veces)
@@ -144,7 +144,7 @@ Notamos que el cliente esta registrado en el ambiente Produccion y no hay operac
 
 ## Configuración de parámetros de CHRONY con puppet
 
-Con el cliente listo y la clase de puppet habilitada por el instructor podemos crear nuestro grupo de configuración personalizado para enviar parámetros de configuración del servidor NTP/CHRONY, el objetivo de crear un grupo de configuración es segmentar la cantidad de servidores que requieren esa configuración especifica, el primer paso es ir a la sección Configurar > Grupos de configuración y creamos un grupo nuevo
+Con el cliente listo y la clase de puppet habilitada por el instructor podemos crear nuestro grupo de configuración personalizado para enviar parámetros de configuración del servidor NTP/CHRONY, el objetivo de crear un grupo de configuración es segmentar la cantidad de servidores que requieren esa configuración especifica, el primer paso es ir a la sección CONFIGURAR > GRUPOS DE CONFIGURACION y creamos un grupo nuevo
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1505.png?raw=true"></p>
 
 Nombramos el grupo con un nombre que nos identifique e incluimos la clase CHRONY a nuestro grupo nuevo
@@ -162,7 +162,7 @@ Nos aseguramos que los parámetros de puppet del cliente estén configurados
 En Clases de Puppet añadimos nuestro grupo de configuracion
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1510.png?raw=true"></p>
 
-Aceptamos la configuración y volvemos a ingresar a Editar, ahora vamos a la sección de Parámetros y sobrescribimos los parámetros
+Aceptamos la configuración y volvemos a ingresar a Editar, ahora vamos a la sección de Parámetros y sobrescribimos los parámetros para que el servidor CHRONY sea <strong>192.168.10.120</strong> o <strong>idm.opennova.pe</strong> y el servicio en <strong>true</strong>
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1511.png?raw=true"></p>
 
 En el cliente satellite ejecutamos el comando del verificacion del agente y analizamos la salida
