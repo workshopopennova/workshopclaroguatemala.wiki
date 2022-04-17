@@ -21,3 +21,10 @@
 </p>
 </p>
 
+### Pre-requisitos para utilizar ejecución remota en Red Hat Satellite. (Demostrativo) 
+
+### Ejecución de comandos remotos vía comandos SSH. (Demostrativo)
+
+### Ejecución de comandos remotos vía comandos Ansible . (Demostrativo)
+
+### Ejecución de comandos remotos utilizando bash shell scripting. (Demostrativo)
