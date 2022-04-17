@@ -29,4 +29,7 @@ Manual de procedimientos del workshop de la solución Red Hat Satellite versión
 <h3> Sesión 04
 <br><a href="sat701">- Registrando Hosts de contenido</a>
 <br><a href="sat702">- Gestión de paqueteria de software</a>
+<h3> Sesión 05
+<br><a href="sat15">- Registrando Hosts de contenido</a>
+<br><a href="sat16">- Gestión de paqueteria de software</a>
 
