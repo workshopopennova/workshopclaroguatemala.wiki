@@ -14,7 +14,7 @@
 </p>
 <p>
 <strong>Laboratorios:</strong>
-<br><strong>- Registrar un sistema RHEL a la plataforma Satellite</strong>
+<br><strong>- Instalacion del agente de puppet</strong>
 <br><strong>- Instalar un paquete vía Satellite</strong>
 <br><strong>- Registrar clases de puppet</strong>
 <br><strong>- Registrar clientes de puppet</strong>
@@ -28,19 +28,26 @@
 
 ## Instalacion del agente de puppet
 El equipo al cual quisieramos registrar el agente de puppet, debera estar registrado primero en la plataforma de Satellite, por ello debemos verificar que cuente al menos con los repositorios de sistema operativo y satellite-tools
-<br>`# yum repolist`
+```
+# yum repolist
+```
 
 En caso de no tener los repositorios activados, hacerlo manualmente con:
-<br>`# subscription-manager repos --enable=rhel-8-for-x86_64-appstream-rpms`
-<br>`# subscription-manager repos --enable=rhel-8-for-x86_64-baseos-rpms`
-<br>`# subscription-manager repos --enable=satellite-tools-6.7-for-rhel-8-x86_64-rpms`
+```
+# subscription-manager repos --enable=rhel-8-for-x86_64-appstream-rpms
+# subscription-manager repos --enable=rhel-8-for-x86_64-baseos-rpms
+# subscription-manager repos --enable=satellite-tools-6.10-for-rhel-8-x86_64-rpms
+```
 
-Instalamos los agentes de katello
-<br>`# yum -y install katello-host-tools`
-<br>`# yum -y install katello-host-tools-tracer`
-<br>`# yum -y install katello-agent`
+De ser necesario, instalamos los agentes de katello
+```
+# yum -y install katello-host-tools
+# yum -y install katello-host-tools-tracer
+# yum -y install katello-agent
+# yum -y install puppet-agent
+```
 
-<h3><br><strong>## Instalar un paquete vía Satellite</strong></h3>
+## Instalar un paquete vía Satellite
 
 La plataforma de satellite permite instalar un paquete a los clientes registrados, intentemos instalar el paquete CHRONY al cliente satellite, antes de iniciar la instalación ingrese al terminal del cliente satellite y valide que no tenga el rpm de chrony instalado
 
