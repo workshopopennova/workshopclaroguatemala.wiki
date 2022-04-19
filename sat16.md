@@ -81,16 +81,40 @@ y dale click al botón **enviar**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1043.png?raw=true">
 
+Observar que la tarea haya finalizado de forma correcta con **100% Éxito**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1044.png?raw=true">
+
+En la parte inferior sobre el nombre del cliente darle **click** al nombre en **host** para verlos detalles
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1045.png?raw=true">
 
+Volvemos a la opción de Programación de tareas remotas dentro de la siguiente casilla seleccionaremos:
+
+* Categoría de trabajo: **Ansible Commands**
+* Plantilla de trabajo: **Run Command - Ansible Default**
+* command: **cat /etc/issue**
+
+y darle **click** al botón **enviar**.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1046.png?raw=true">
+
+Observar que la tarea haya finalizado de forma correcta con **100% Éxito**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1047.png?raw=true">
 
+En la parte inferior sobre el nombre del cliente darle **click** al nombre en **host** para verlos detalles
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1048.png?raw=true">
 
+Simular un logeo y validar que podamos visualizar el banner correspondiente en el cliente ejecutando:
+```
+# ssh root@client01
+# cat /etc/issue
+My custom ssh banner from Satellite!
+# cat /etc/ssh/sshd_config | grep Banner
+Banner /etc/issue
+```
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1049.png?raw=true">
 
 ## Ejecución de comandos remotos vía ansible roles. (Demostrativo)
