@@ -21,19 +21,53 @@
 
 ## Ejecución de comandos remotos vía ansible playbooks. (Demostrativo) 
 
+Descargar en el servidor cliente la siguiente plantilla de ansible playbook
+```
+# wget ftp://192.168.10.124/ansible/playbook-workshop.yml
+```
+Inspeccionar y discutir el contenido de la plantilla.
+
+Para generar una plantilla de ansible playbook en Red Hat Satellite ir a **Hosts > Job templates**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1035.png?raw=true">
+
+Luego seleccionar la opción de **Nueva plantilla de trabajo**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1036.png?raw=true">
 
+Dentro del Tab Plantilla ingresar:
+
+* Plantilla De Trabajo|Nombre: **Custom SSH Banner**
+* En el editor: Copiar y pegar el **contenido** del **playbook-workshop.yml**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1037.png?raw=true">
+
+Dentro del tab Entradas:
+
+* Agregar entrada
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1038.png?raw=true">
 
+Dentro del tab Entradas ingresar:
+
+* Template Input|Name: **banner_var**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1039.png?raw=true">
+
+Dentro del tab Empleo ingresar:
+
+* Categoría de trabajo: **Ansible Playbook**
+* Provider Type: **Ansible**
+
+y darle **click** al botón **enviar**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1040.png?raw=true">
 
+Seleccionar dentro de **Host > Todo los hosts** el cliente correspondiente y darle click al **nombre**.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1041.png?raw=true">
+
+Seleccionar la opción de **Programar trabajo remoto**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1042.png?raw=true">
 
