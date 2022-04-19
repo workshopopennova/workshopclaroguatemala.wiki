@@ -69,62 +69,161 @@ and check to make sure that only the key(s) you wanted were added.
 
 ### Ejecución de comandos remotos vía comandos SSH. (Demostrativo)
 
+Para ir a las opciones de ejecución remota podemos utilizar la opción de **Hosts > Todos los hosts**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1011.png?raw=true">
+
+Luego seleccionar el cliente respectivo y darle click sobre el **Nombre**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1012.png?raw=true">
 
+Luego seleccionar la opción de **Programar trabajo remoto**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1013.png?raw=true">
+
+Dentro de la siguiente casilla seleccionaremos:
+
+* Categoría de trabajo: **Commands**
+* Plantilla de trabajo: **Run Command - SSH Default**
+* command: **df -h**
+
+Darle click a botón **enviar**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1014.png?raw=true">
 
+Observar que la tarea haya finalizado de forma correcta con **100% Éxito**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1015.png?raw=true">
+
+En la parte inferior sobre el nombre del cliente darle **click** al nombre en **host** para verlos detalles
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1016.png?raw=true">
 
+Observar la salida correcta de la tarea ejecutada remotamente.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1017.png?raw=true">
+
+Volvemos nuevamente a la opción de Programación de tareas remotas dentro de la siguiente casilla seleccionaremos:
+
+* Categoría de trabajo: **Packages**
+* Plantilla de trabajo: **Package Action - SSH Default**
+* action: **install**
+* package: **zsh**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1017-1.png?raw=true">
 
+Observar que la tarea haya finalizado de forma correcta con **100% Éxito**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1017-2.png?raw=true">
+
+En la parte inferior sobre el nombre del cliente darle **click** al nombre en **host** para verlos detalles
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1017-3.png?raw=true">
 
 ### Ejecución de comandos remotos vía comandos Ansible. (Demostrativo)
 
+Volvemos nuevamente a la opción de Programación de tareas remotas dentro de la siguiente casilla seleccionaremos:
+
+* Categoría de trabajo: **Ansible Commands**
+* Plantilla de trabajo: **Run Command - Ansible Default**
+* command: **lsblk -f**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1018.png?raw=true">
+
+Observar que la tarea haya finalizado de forma correcta con **100% Éxito**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1019.png?raw=true">
 
+En la parte inferior sobre el nombre del cliente darle **click** al nombre en **host** para verlos detalles
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1020.png?raw=true">
+
+Volvemos nuevamente a la opción de Programación de tareas remotas dentro de la siguiente casilla seleccionaremos:
+
+* Categoría de trabajo: **Ansible Packages**
+* Plantilla de trabajo: **Package Action - Ansible Default**
+* state: **present**
+* name: **net-tools, bind-utils, sos, tree, vim**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1021.png?raw=true">
 
+Observar que la tarea haya finalizado de forma correcta con **100% Éxito**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1022.png?raw=true">
+
+Volvemos nuevamente a la opción de Programación de tareas remotas dentro de la siguiente casilla seleccionaremos:
+
+* Categoría de trabajo: **Ansible Commands**
+* Plantilla de trabajo: **Run Command - Ansible Default**
+* command: **rpm -qa | grep -e net-tools -e bind-utils -e sos -e tree -e vim**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1023.png?raw=true">
 
+Observar que la tarea haya finalizado de forma correcta con **100% Éxito**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1024.png?raw=true">
+
+En la parte inferior sobre el nombre del cliente darle **click** al nombre en **host** para verlos detalles
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1025.png?raw=true">
 
 ### Ejecución de comandos remotos utilizando bash shell scripting. (Demostrativo)
 
+Ir a las opciones de **job templates** utilizar la opción de **Hosts > Job templates**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1026.png?raw=true">
+
+Dentro de la pagina **Plantillas de trabajo** seleccionar **Nueva plantilla de trabajo**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1027.png?raw=true">
 
+En el tab **Plantilla** colocar la siguiente información:
+
+* Plantilla de trabajo|Nombre: **Backup etc directory**
+
+Descargar el siguiente script [ftp://192.168.10.124/bash/backup.sh](ftp://192.168.10.124/bash/backup.sh) a su estación cliente e inspeccionar.
+
+* Dentro del **editor** colocar el contenido del **script backup.sh**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1028.png?raw=true">
+
+En el tab **Empleo** seleccionar:
+
+* Categoría de trabajo: Commands
+* Provider Type: SSH
+
+y darle click al botón **enviar**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1029.png?raw=true">
 
+Volvemos nuevamente a la opción de Programación de tareas remotas dentro de la siguiente casilla seleccionaremos:
+
+* Categoría de trabajo: **Commands**
+* Plantilla de trabajo: **Backup etc directory**
+
+y darle click al botón **enviar**.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1030.png?raw=true">
+
+Observar que la tarea haya finalizado de forma correcta con **100% Éxito**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1031.png?raw=true">
 
+En la parte inferior sobre el nombre del cliente darle **click** al nombre en **host** para verlos detalles
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1032.png?raw=true">
+
+Clonar la plantilla de trabajo **Backup etc directory**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1033.png?raw=true">
 
+En la opción de Plantilla de Trabajo| Nombre indicar Backup etc directory User 1 luego darle click al botón enviar, con esto ya tenemos una copia de una plantilla de trabajo. 
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1034.png?raw=true">
 
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1034-1.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1034-2.png?raw=true">
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1034-3.png?raw=true">
 ### Laboratorio
