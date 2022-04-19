@@ -221,9 +221,23 @@ En la opción de Plantilla de Trabajo| Nombre indicar Backup etc directory User 
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1034.png?raw=true">
 
+Verificamos que se haya creado correctamente el **clon**.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1034-1.png?raw=true">
+
+Volvemos nuevamente a la opción de Programación de tareas remotas dentro de la siguiente casilla seleccionaremos:
+
+* Categoría de trabajo: **Commands**
+* Plantilla de trabajo: **Backup etc directory User 1**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1034-2.png?raw=true">
 
+Observar que la tarea haya finalizado de forma correcta con **100% Éxito**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1034-3.png?raw=true">
+
+En la parte inferior sobre el nombre del cliente darle **click** al nombre en **host** para verlos detalles
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1034-4.png?raw=true">
+
 ### Laboratorio
