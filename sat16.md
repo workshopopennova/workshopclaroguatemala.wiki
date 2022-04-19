@@ -71,6 +71,14 @@ Seleccionar la opción de **Programar trabajo remoto**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1042.png?raw=true">
 
+En la opción de Programación de tareas remotas dentro de la siguiente casilla seleccionaremos:
+
+* Categoría de trabajo: **Ansible Playbook**
+* Plantilla de trabajo: **Custom SSH Banner**
+* banner_var: **My custom ssh banner from Satellite!**
+
+y dale click al botón **enviar**.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1043.png?raw=true">
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1044.png?raw=true">
