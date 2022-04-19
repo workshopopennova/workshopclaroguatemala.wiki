@@ -48,8 +48,23 @@ Es recomendable utilizar el procedimiento de Registro de cliente utilizando el s
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1010.png?raw=true">
 
-NOTA: En el caso de utilizar otro procedimiento de registro de clientes considerar copiar las llaves ssh del servidor satellite hacia los clientes como indica la siguiente linea.
+**NOTA: En el caso de utilizar otro procedimiento de registro de clientes considerar copiar las llaves ssh del servidor satellite hacia los clientes como indica la siguiente linea.**
 ```
+[root@satellite ~]# ssh-copy-id -i ~foreman-proxy/.ssh/id_rsa_foreman_proxy.pub root@client01
+/usr/bin/ssh-copy-id: INFO: Source of key(s) to be installed: "/usr/share/foreman-proxy/.ssh/id_rsa_foreman_proxy.pub"
+The authenticity of host 'client01 (192.168.0.191)' can't be established.
+ECDSA key fingerprint is SHA256:ofx/QmfXcWBaH9a9/7FxYP9ga7eerw0DzTLFso+IR9A.
+ECDSA key fingerprint is MD5:17:47:6d:4f:39:ae:f9:30:10:76:6f:86:3c:1d:e3:1d.
+Are you sure you want to continue connecting (yes/no)? yes
+/usr/bin/ssh-copy-id: INFO: attempting to log in with the new key(s), to filter out any that are already installed
+/usr/bin/ssh-copy-id: INFO: 1 key(s) remain to be installed -- if you are prompted now it is to install the new keys
+My custom ssh banner from Satellite!
+root@client01's password:
+
+Number of key(s) added: 1
+
+Now try logging into the machine, with:   "ssh 'root@client01'"
+and check to make sure that only the key(s) you wanted were added.
 ```
 
 ### Ejecución de comandos remotos vía comandos SSH. (Demostrativo)
