@@ -263,7 +263,7 @@ Pista:
 * Plantilla de trabajo: **Run Command - SSH Default**
 * command: **tar -xJvf /tmp/etc_15042022144059.tar.xz -C /var/tmp**  << cambiar por el nombre de su backup
 
-**NOTA: En el punto 2 podrá visualizar exactamente cual es el nombre de su archivo de backup tomando su actual, ese valor reemplazarlo por el indicado en la pista. Adicionalmente utilizar el comando ls -l /var/tmp/etc/*  para validar que se haya desempaquetado el backup de manera correcta, utilizar para la validación comando de ejecución remota vía Red Hat Satellite**
+**NOTA: En el punto 2 podrá visualizar exactamente cual es el nombre de su archivo de backup tomando su actual, ese valor reemplazarlo por el indicado en la pista. Adicionalmente utilizar el comando ls -lR /var/tmp/etc/ para validar que se haya desempaquetado el backup de manera correcta, utilizar para la validación comando de ejecución remota vía Red Hat Satellite**
 
 <br>4. Utilizando comandos de ejecución remota ansible instalar los siguientes paquetes de software: net-tools, bind-utils, sos, tree, vim, tmux, lsof.
 Pista
