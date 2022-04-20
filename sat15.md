@@ -252,12 +252,14 @@ Pista:
 * command: **tar -cJvf /tmp/etc_$(date +%d%m%Y%H%M%S).tar.xz /etc**
 
 <br>2. Validar utilizando los comandos de ejecución remota por ssh que el directorio /tmp contenga el backup generado en el punto 1.
+
 Pista:
 * Categoría de trabajo: **Commands**
 * Plantilla de trabajo: **Run Command - SSH Default**
 * command: **ls -l /tmp**
 
 <br>3. Utilizando comandos de ejecución remota ssh descomprimir el backup generado en el punto 1 dentro de /var/tmp.
+
 Pista:
 * Categoría de trabajo: **Commands**
 * Plantilla de trabajo: **Run Command - SSH Default**
@@ -266,6 +268,7 @@ Pista:
 **NOTA: En el punto 2 podrá visualizar exactamente cual es el nombre de su archivo de backup tomando su actual, ese valor reemplazarlo por el indicado en la pista. Adicionalmente utilizar el comando ls -lR /var/tmp/etc/ para validar que se haya desempaquetado el backup de manera correcta, utilizar para la validación comando de ejecución remota vía Red Hat Satellite**
 
 <br>4. Utilizando comandos de ejecución remota ansible instalar los siguientes paquetes de software: net-tools, bind-utils, sos, tree, vim, tmux, lsof.
+
 Pista
 * Categoría de trabajo: **Ansible Packages**
 * Plantilla de trabajo: **Package Action - Ansible Default**
@@ -273,12 +276,14 @@ Pista
 * name: **net-tools, bind-utils, sos, tree, vim, tmux, lsof**
 
 <br>5. Utilizando comandos de ejecución remota ansible valide que los paquetes instalados en el punto 4 se encuentran instalados correctamente.
+
 Pista
 * Categoría de trabajo: **Ansible Commands**
 * Plantilla de trabajo: **Run Command - Ansible Default**
 * command: **rpm -qa | grep -e net-tools -e bind-utils -e sos -e tree -e vim -e tmux -e lsof**
 
 <br>6. Utilizando el contenido del script ubicado en ftp://192.168.10.124/bash/backup.sh crear una plantilla de trabajo que tenga la siguiente información:
+
 Pista:
 Tab Plantilla
 * Nombre de la plantilla: **Backup etc directory User X**
