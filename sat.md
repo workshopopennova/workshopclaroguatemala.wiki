@@ -33,4 +33,6 @@ Manual de procedimientos del workshop de la solución Red Hat Satellite versión
 <br><a href="sat15">- Gestión de ejecución remota vía Red Hat Satellite</a>
 <br><a href="sat17">- Gestión de ejecución remota con puppet vía Red Hat Satellite</a>
 <br><a href="sat16">- Gestión de ejecución remota con ansible vía Red Hat Satellite</a>
-
+<h3> Sesión 06
+<br><a href="sat18">- Gestión de Red Hat Insights</a>
+<br><a href="sat19">- Gestión de Políticas de Seguridad Openscap</a>
