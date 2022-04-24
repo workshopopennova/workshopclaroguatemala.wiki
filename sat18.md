@@ -267,42 +267,20 @@ Luego regresamos al cliente y volvemos a ejecutar los comandos de consulta, en e
 
 
 ### Laboratorio
-1. Con el contenido de ftp://192.168.10.124/ansible/playbook-workshop.yml crear una plantilla que contenga la siguiente información:
-**Pista:**
-Dentro del Tab Plantilla ingresar:
+1. Con lo revisado en el capitulo crear los siguientes recursos:
 
-* Plantilla De Trabajo|Nombre: **Custom SSH Banner User X**
-* En el editor: Copiar y pegar el **contenido** del **playbook-workshop.yml**
+* Lifecycle: Validar que tenga disponible su Lifecycle ProduccionX creado en sesiones anteriores sino lo tiene crearlo.
+* Content View: CV_PROD_RHEL7_USER_1 ( Copiar del recursos CV_PROD_RHEL7)
+* Activation Key: AK_PROD_RHEL7_USER_1 ( Copiar del recurso AK_PROD_RHEL7)
+* Host Group: HG_PROD_RHEL7_USER_1 ( Clonar del recurso HG_PROD_RHEL7)
 
-Dentro del tab Entradas:
 
-* Agregar entrada
+Con los recursos creados para cliente Red Hat Enteprise Linux 7, proceder a registrar su node0X.opennova.pe asignado. 
+* Ir a Host > Register Host y crear una llave de registro por script web para registro automático de su cliente.
 
-Dentro del tab Entradas ingresar:
+Al final de este ejercicio deberá validar que su cliente se encuentre registrado de manera satisfactoria en Red Hat Satellite y en Red Hat Insights, el instructor validara si su equipo aparece registrado en el portal publico Red Hat Insights.
 
-* Template Input|Name: **banner_var**
+2. Una vez registrado su cliente proceder a remediar utilizando la recomendación de Insights.
 
-Dentro del tab Empleo ingresar:
-
-* Categoría de trabajo: **Ansible Playbook**
-* Provider Type: **Ansible**
-
-2. Ejecutar la plantilla ansible en el cliente asignado y verificar que el banner ssh este correctamente configurado.
-
-3. Importar el rol motd_X dentro de Red Hat Satellite, el cual deberá contener una variable con la siguiente información:
-**Pista:**
-En la seccion de **Ansible Variable Details** ingresar la siguiente información:
-
-* Clave De Busqueda|Clave: **new_var**
-* Ansible Role: **motd_X**
-
-En la seccion de Comportamiento predeterminado ingresar la siguiente información:
-* Clave De Busqueda|Anular: **darle click a la casilla para activar.**
-* Parameter Type: **cadena**
-* Valor Predeterminado: **Bienvenido al Workshop Red Hat Satellite! creado por User X**
-
-y darle click al botón **enviar**.
-
-4. Editar el cliente asignado y seleccionar solamente su rol motd_X y ejecutar el rol respectivo.
-
-5. Validar vía ejecución remota y terminal que el archivo /etc/motd contenga el valor de: **Bienvenido al Workshop Red Hat Satellite! creado por User X**
+* **Ubicar** su equipo **node0X.opennova.pe** dentro de **Configurar > Insights** , seleccionar el aviso de **Decreased security: OpenSSH Ciphers and MACs settings** y proceda con la remediación de ese aviso.
+* Al finalizar valide en su cliente que los cambios se han ejecutado correctamente.
