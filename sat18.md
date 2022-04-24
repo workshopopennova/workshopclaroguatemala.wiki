@@ -20,65 +20,128 @@
 
 ## Requerimientos de clientes para trabajar con Red Hat Insights. (Demostrativo) 
 
+Crear o validar que se cuente con un ambiente de ciclo de vida definido para la administración del recurso de cliente Red Hat Enterprise Linux
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1800.png?raw=true">
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1801.png?raw=true">
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1802.png?raw=true">
+Crear una vista de contenido donde se cuenta con todos los repositorios a utilizar por el cliente, en el siguiente ejemplo se preparara una vista de contenido para los clientes Red Hat Enterprise Linux 7, entrando a **Contenido > Content Views**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1803.png?raw=true">
 
+En la lista de recursos de **vistas de contenido** seleccionar **CV_PROD_RHEL7** 
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1804.png?raw=true">
+
+Dentro del recurso darle la opción **Copy Content View** para copiarlo.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1805.png?raw=true">
 
+En la opción de **New Name** ingresar: **CV_PROD_RHEL7_USER_1** y darle click al botón **Create**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1806.png?raw=true">
+
+Validar en la seccion de **Yum Content** que estén 3 repositorios de **Red Hat Enterprise Linux 7 Server**, **Red Hat Insights 3 for RHEL 7 Server**, **Red Hat Satellite Tools 6.10 for RHEL7 Server** y darle click al boton de la parte superior derecha **Publish New Version**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1807.png?raw=true">
 
+En la pagina de **Publish New Version** darle click en **Guardar**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1808.png?raw=true">
+
+Validar que la barra de progreso empiece funcionar.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1809.png?raw=true">
 
+Cuando este disponible darle click a la acción de **Promote**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1810.png?raw=true">
+
+Seleccionar el ambiente correspondiente en este caso **Produccion1** y dar click al botón **Promote Version**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1811.png?raw=true">
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1812.png?raw=true">
 
+Validar que en la seccion de **Environments** este disponible el ambiente **Library y Produccion1**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1813.png?raw=true">
+
+Crear una nueva llave de activación ingresando a **Contenido > Activation Keys**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1814.png?raw=true">
 
+Seleccionar la llave de activación **AK_PROD_RHEL7** y darle **click**.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1815.png?raw=true">
+
+En la pantalla de **Details** seleccionar en la parte superior derecha la opción **Copy Activation Key**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1816.png?raw=true">
 
+En la opción de **New Name** ingresar: **AK_PROD_RHEL7_USER_1** y darle click al boton **Create**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1817.png?raw=true">
+
+Verificar que la opción de **Release Version**: indique **7Server**, el ambiente **Produccion1** y el **Content View CV_PROD_RHEL7_USER_1**. 
+Nota: En el caso de utilizar otro USER colocarle su valor respectivo.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1818.png?raw=true">
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1819.png?raw=true">
 
+En la opción de Suscripciones verificar que **Auto-Attach** este en **si**, y seleccionar una suscripción de **Red Hat Cloud Infraestructure, Self-Support**.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1820.png?raw=true">
+
+En la opción de **Repository Sets**, verificar que tengamos habilitados los repositorios configurados en el Content View anterior con el estado de Enabled(overridden).
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1821.png?raw=true">
 
+Verificar que nuestra llave de activación se encuentre disponible.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1822.png?raw=true">
+
+Crear un Grupo de host ingresando a la opción **Configurar > Grupo de host**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1823.png?raw=true">
 
+Seleccionar el Grupo de host: **HG_PROD_RHEL7** y seleccionar de Acciones la opción de **Clonar**.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1824.png?raw=true">
+
+Ingresar el nombre HG_PROD_RHEL7_USER_1, verificar que las opciones indicadas estén seleccionadas.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1825.png?raw=true">
 
+En la opción de **Llaves de Activación** reemplazar por:**AK_PROD_RHEL7_USER_1** y darle click al botón Enviar.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1826.png?raw=true">
+
+Seleccionar la opción de **Host > Register Host**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1827.png?raw=true">
 
+En la pagina de Register host seleccionar:
+
+* Organización: **OpenNova**
+* Location: **Lima**
+* Grupo de hosts: **HG_PROD_RHEL7_USER_1**
+* Sistema Operativo: **RedHat7**
+* Capsule Inteligente: **satellite.opennova.pe**
+
+Seleccionar el **check **de insecure y darle click al botón **generar**.
+
+En **Registration command**, copiar el comando generado.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1828.png?raw=true">
 
+Dentro del sistema operativo Red Hat Enterprise Linux 7 copiar la llave generada para proceder al registro, habilitación de ejecución remota y registro en Red Hat Insights.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1829.png?raw=true">
+
+Verificar que el cliente node0X.opennova.pe se encuentre debidamente registrado y subscrito.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1830.png?raw=true">
 
