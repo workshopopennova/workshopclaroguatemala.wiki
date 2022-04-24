@@ -148,55 +148,120 @@ Verificar que el cliente node0X.opennova.pe se encuentre debidamente registrado 
 
 ## Administración de Red Hat Insights vía Red Hat Satellite. (Demostrativo)
 
+Para revisar la configuración de integración con Red Hat Insights ingresar a Configurar > **Inventory Upload**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1831.png?raw=true">
+
+En la parte superior derecha podrá controlar las opciones de como queremos que se carguen los clientes registrados que tengan el cliente insight-client instalados y configurados. También encontraremos un boton para **Restart** que recargara la información de inventario actual e indicara si el servicio se puede contactar hacia el portal de insights publico.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1832.png?raw=true">
 
+También encontraremos la opción de **Configure Cloud Connector** que es el pre-requisito para poder integrarnos al portal de Insights Publico, este nos permitirá posteriormente poder ejecutar remediaciones sugeridas por Insights.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1833.png?raw=true">
+
+Esta es una salida satisfactoria de la ejecución del **Configure Cloud Connector**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1833-1.png?raw=true">
 
+El cual es un playbook de ansible que esta habilitado en la solución de Red Hat Satellite para facilitar el procedimiento de integración. 
+**Nota:** estas opciones son solo para visualizar no ejecutar.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1833-2.png?raw=true">
+
+Una vez configurar el **Cloud Connector** lo podremos visualizar desde el **portal publico de Red Hat Insights** en la seccion de **Sources**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1833-3.png?raw=true">
 
+El siguiente boton de configuración sincroniza el inventario de insight hacia nuestro servidor Satellite. Solo se mostraran recomendaciones en los equipos afectados.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1834.png?raw=true">
+
+Luego podemos ir al panel de Insights desde, **Configurar > Insights**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1835.png?raw=true">
 
+Ahi podremos encontrar opciones de **Sincronización automática**, **Sincronización de recomendaciones** y se visualizara el **Riesgo de la recomendación** y si existe o no **remediación por ansible**.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1836.png?raw=true">
+
+También podremos encontrar en la lista nuestro equipo registrado en los pasos anteriores, **ubicar** los equipos de nombre **node0X.opennova.pe**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1837.png?raw=true">
 
+Dentro del portal de **Red Hat Insights publico** darle click a la opción de **Red Hat Enterprise Linux**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1838.png?raw=true">
+
+Nos mostrara un **Dashboard** de las diferentes opciones que podemos manejar y un **estado del uso**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1839.png?raw=true">
 
+Dentro de la opción **Inventory** podremos encontrar los **node0X.opennova.pe** registrados en el paso anterior
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1840.png?raw=true">
+
+Podremos consultar su **Información General**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1841.png?raw=true">
 
+Podremos consultar sus **Advertencias o Avisos**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1842.png?raw=true">
+
+En los cuales encontraremos una que hace mención a **Decreased security: OpenSSH Ciphers and MACs settings**. Dentro de su detalle encontraremos información relevante de configuración y saber si esta sugerencia cuenta o no con un despliegue vía ansible.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1843.png?raw=true">
 
+Podremos consulta sus **Vulnerabilidades**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1844.png?raw=true">
+
+Podremos consulta su **Politica de cumplimiento**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1845.png?raw=true">
 
+Podremos consulta sus **Parches**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1846.png?raw=true">
+
+Luego nos dirigimos al cliente node01.opennova.pe y consultamos las versiones actuales de openssh y la configuracion de su archivo principal, con los siguientes comandos:
+
+```
+# yum list installed | grep openssh
+# rpm -qa | grep ^openssh
+# cat /etc/ssh/sshd_config | grep -e ^Ciphers -e ^MACs
+```
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1847.png?raw=true">
 
+Dentro de la pagina **Red Hat Insights** en **Red Hat Satellite** seleccionamos la casilla en **node01.opennova.pe** que indique **Decreased security: OpenSSH Ciphers and MACs settings**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1848.png?raw=true">
+
+En el resumen de la remediación darle click al boton **Remediate**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1849.png?raw=true">
 
+Nos redireccionara a la **pagina de ejecución remota** la cual se configurara de manera **automática**, inspeccionamos los parámetros y le damos **click ** al boton **Enviar**.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1850.png?raw=true">
+
+Esperamos hasta que la tarea finalize
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1851.png?raw=true">
 
+Inspeccionamos la salida de la ejecución, y validamos que hay cambios realizados.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1852.png?raw=true">
+
+Luego regresamos al cliente y volvemos a ejecutar los comandos de consulta, en esta oportunidad podremos ver que hay una nueva version de openssh y parámetros configurados en Ciphers y MACs dentro del archivo sshd_config.
+
+```
+# yum list installed | grep openssh
+# rpm -qa | grep ^openssh
+# cat /etc/ssh/sshd_config | grep -e ^Ciphers -e ^MACs
+```
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1853.png?raw=true">
 
