@@ -131,7 +131,7 @@ En la pagina de Register host seleccionar:
 * Sistema Operativo: **RedHat7**
 * Capsule Inteligente: **satellite.opennova.pe**
 
-Seleccionar el **check **de insecure y darle click al botón **generar**.
+Seleccionar el **check** de insecure y darle click al botón **generar**.
 
 En **Registration command**, copiar el comando generado.
 
