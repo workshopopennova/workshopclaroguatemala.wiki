@@ -510,7 +510,7 @@ Desplegar las tareas y verificar que todas estén en estado passed.
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1998.png?raw=true">
 
 ### Laboratorio
-1. Con la información de la primera seccion crear un Politica de cumplimiento completa de nombre: **OpenSCAP-Policy0X**
+#### 1. Con la información de la primera seccion crear un Politica de cumplimiento completa de nombre: **OpenSCAP-Policy0X**
 
 Pista:
 
@@ -530,30 +530,31 @@ En **Organizations** seleccionar **OpenNova**
 En **Hostgroups** seleccionar: **HG_PROD_RHEL7_USER_X**
 
 
-2. Con el Hostgroup configurado: **HG_PROD_RHEL7_USER_X** correr **Run Ansible Roles** para configurar su **cliente node0X.opennova.pe**
+#### 2. Con el Hostgroup configurado: **HG_PROD_RHEL7_USER_X** correr **Run Ansible Roles** para configurar su **cliente node0X.opennova.pe**
 
-3. Verifique en su cliente que la politica de cumplimiento se ha configurado correctamente y ejecute la tarea remota para generar el informe.
+#### 3. Verifique en su cliente que la politica de cumplimiento se ha configurado correctamente y ejecute la tarea remota para generar el informe.
 
 Pista:
 En tareas remotas ejecutar:
 * Categoría de trabajo: OpenSCAP
 * Plantilla de trabajo: Run OpenSCAP scans
 
-4. Visualice el informe de cumplimiento y remédielo con el playbook rhel7-playbook-cis. 
+#### 4. Visualice el informe de cumplimiento y remédielo con el playbook rhel7-playbook-cis. 
 
 Pista:
 * Categoría de trabajo: Ansible Playbook
 * Plantilla de trabajo: rhel7-playbook-cis
 
-5. Vuelva a Ejecutar la tarea remota para generar un nuevo reporte de cumplimiento y verifique que la cantidad de tareas fallidas han disminuido.
+#### 5. Vuelva a Ejecutar la tarea remota para generar un nuevo reporte de cumplimiento y verifique que la cantidad de tareas fallidas han disminuido.
 
 Pista:
 En tareas remotas ejecutar:
 * Categoría de trabajo: OpenSCAP
 * Plantilla de trabajo: Run OpenSCAP scans
 
-6. Con la información de la segunda seccion crear un Politica de cumplimiento personalizada  de nombre: **OpenSCAP-Custom-Policy01** , podra encontrar la politica en:
+#### 6. Con la información de la segunda seccion crear un Politica de cumplimiento personalizada  de nombre: **OpenSCAP-Custom-Policy01** , podra encontrar la politica en:
 
+```
 # curl -O ftp://192.168.10.24/openscap/ssg-rhel7-ds-tailoring-custom-on-01
 ```
 Pista
@@ -573,15 +574,15 @@ En **Locations** seleccionar **Lima** y darle **siguiente**
 
 En **Organizations** seleccionar **OpenNova** y darle **siguiente**
 
-En **Hostgroups** seleccionar: **HG_PROD_RHEL7_USER_1** y darle click en **Enviar**
+En **Hostgroups** seleccionar: **HG_PROD_RHEL7_USER_X** y darle click en **Enviar**
 
 **NOTA: No olvidar retirar de la primera politica OpenSCAP-Policy0X el HG_PROD_RHEL7_USER_1 antes de proseguir**
 
-7. Con el Hostgroup configurado: **HG_PROD_RHEL7_USER_X** correr **Run Ansible Roles** para configurar su **cliente node0X.opennova.pe**
+#### 7. Con el Hostgroup configurado: **HG_PROD_RHEL7_USER_X** correr **Run Ansible Roles** para configurar su **cliente node0X.opennova.pe**
 
-8. Antes de proceder desinstale aide del cliente node0X.opennova.pe utilice el playbook Uninstall Aide.
+#### 8. Antes de proceder desinstale aide del cliente node0X.opennova.pe utilice el playbook Uninstall Aide.
 
-9. Verifique en su cliente que la politica de cumplimiento se ha configurado correctamente y ejecute la tarea remota para generar el informe, en este caso la ejecucion la hara manualmente desde el servidor.
+#### 9. Verifique en su cliente que la politica de cumplimiento se ha configurado correctamente y ejecute la tarea remota para generar el informe, en este caso la ejecucion la hara manualmente desde el servidor.
 
 Pista
 
@@ -596,8 +597,8 @@ Este ultimo comando lo puede copiar y pegar de la salida de:
 cat /etc/cron.d/foreman_scap_client_cron
 ```
 
-10. Revise el informe de cumplimiento generado y valide que hay 2 tareas leidas y 2 en fail.
+#### 10. Revise el informe de cumplimiento generado y valide que hay 2 tareas leidas y 2 en fail.
 
-11. Remedie las tareas fallidas utilizando los playbooks: **Install Aide** y **Build and Test Database Aide**, para esta operación deberá clonar cada playbook y renombrarlo por Install Aide User 0X y Build and Test Database Aide User 0X respectivamente.
+#### 11. Remedie las tareas fallidas utilizando los playbooks: **Install Aide** y **Build and Test Database Aide**, para esta operación deberá clonar cada playbook y renombrarlo por Install Aide User 0X y Build and Test Database Aide User 0X respectivamente.
 
-12. Finalmente vuelva a ejecutar desde el servidor cliente node0X.opennova.pe una nueva revisión de cumplimiento en este caso todas las tareas deberán estar en passed al 100%.
+#### 12. Finalmente vuelva a ejecutar desde el servidor cliente node0X.opennova.pe una nueva revisión de cumplimiento en este caso todas las tareas deberán estar en passed al 100%.
