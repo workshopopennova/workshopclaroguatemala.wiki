@@ -20,10 +20,10 @@
 |Dany Perez     |   dperez  | client07  | 192.168.10.197| node07  |192.168.10.217 | root|
 
 ### **Turno Tarde**
-| Nombre | Satellite User | Estación | IP | User |
-| --- | --- | --- | --- | --- | 
-|Jhonatan Lam  |  jlam   | client08  | 192.168.10.198| root |
-|Ary Hernández |  ahernandez   | client09  | 192.168.10.199| root |
-|Luis Rivera    |  lrivera   | client10  | 192.168.10.200| root|
-|Nelson Flores     |  fnelson   | client11  | 192.168.10.201|   root |
-|Ronan Sánchez     |   jsanchez  | client12  | 192.168.10.202|root |
+| Nombre | Satellite User | Estación | IP Client | Estación | IP Node RHEL7 | User | 
+| --- | --- | --- | --- | --- | --- | --- |
+|Jhonatan Lam  |  jlam   | client08  | 192.168.10.198| node08  |192.168.10.218 |root |
+|Ary Hernández |  ahernandez   | client09  | 192.168.10.199| node09  |192.168.10.219 |root |
+|Luis Rivera    |  lrivera   | client10  | 192.168.10.200| node10  |192.168.10.220 |root|
+|Nelson Flores     |  fnelson   | client11  | 192.168.10.201|   node11  |192.168.10.221 |root |
+|Ronan Sánchez     |   jsanchez  | client12  | 192.168.10.202|node12  |192.168.10.222 |root |
