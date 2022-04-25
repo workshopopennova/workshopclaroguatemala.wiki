@@ -20,49 +20,119 @@
 
 ## Gestión de políticas de seguridad completas Openscap en Red Hat Satellite. (Demostrativo)
 
+Para ver las políticas cargadas ir a **Hosts > SCAP contents**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1900.png?raw=true">
+
+Podrá visualizar **políticas de seguridad** en contenido **scap** para **Red Hat Enterprise Linux 6,7 y 8**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1901.png?raw=true">
 
+Para configurar políticas de seguridad ir a **Hosts > Policies**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1902.png?raw=true">
+
+En la pagina de **Políticas de cumplimiento** darle **click** a **Nueva politica**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1903.png?raw=true">
 
+En **Opciones de implementacion**, seleccionar **Ansible** y darle **siguiente**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1904.png?raw=true">
+
+En Atributos de politicas ingresar:
+
+* Name: **OpenSCAP-Policy01**
+* Description: **Politica de seguridad RHEL7**
+
+darle **click** al boton **siguiente**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1905.png?raw=true">
 
+En **SCAP Content**, seleccionar:
+
+* Contenido de SCAP: **Red Hat rhel7 default content**
+* Perfil XCCDF: **CIS Red Hat Enterprise Linux 7 Benchmark for level 2 - Server**
+* Personalizando archivo: **Dejar por defecto** en Elegir archivo de personalizacion.
+
+darle **click** al boton **siguiente**.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1906.png?raw=true">
+
+En **Schedule**, seleccionar:
+
+* Period: **Weekly**
+* Weekday: **Friday**
+
+darle **click** al boton **siguiente**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1907.png?raw=true">
 
+En **Locations**, seleccionar: **Lima**
+
+darle **click** al boton **siguiente**.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1908.png?raw=true">
+
+En **Organizations**, seleccionar: **OpenNova**
+
+darle **click** al boton **siguiente**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1909.png?raw=true">
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1910.png?raw=true">
+En **Grupo de host**, seleccionar: **HG_PROD_RHEL7_USER_1**
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1911.png?raw=true">
+darle **click** al boton **enviar**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1912.png?raw=true">
 
+Visualizar que tengamos la politica de cumplimiento configurada como se indica.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1913.png?raw=true">
+
+Validar que en content host tengamos registrado el cliente **node0X.opennova.pe** como se indica.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1914.png?raw=true">
 
+Ir a **Configurar > Grupo de hosts**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1915.png?raw=true">
+
+Seleccionar y dar click al Grupo de host: **HG_PROD_RHEL7_USER_1**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1916.png?raw=true">
 
+Validar que la opción de **OpenSCAP Capsule** indique: **satellite.opennova.pe**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1917.png?raw=true">
+
+Validar que el **Ansible Roles**: **theforeman.foreman_scap_content** este en la columna de **Assigned Ansible Roles**
+
+darle **click** al boton **enviar**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1918.png?raw=true">
 
+En la pagina de **Grupo de hosts**, seleccionar en las acciones de **HG_PROD_RHEL7_USER_1** la opción de **Run all Ansible roles**, el cual configurara el cliente con la politica creada para luego poder ejecutar revisiones de cumplimiento.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1919.png?raw=true">
+
+Validar que la tarea Run Ansible roles finalice de manera Exitosa
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1920.png?raw=true">
 
+Revisar la salida de la tarea y validar que hay tareas en estado ok y changed.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1921.png?raw=true">
+
+Dentro del sistema operativo cliente node0X.opennova.pe, validar los siguientes comandos:
+
+```
+# yum repolist
+# cat /etc/cron.d/foreman_scap_client_cron
+# cat /etc/foreman_scap_client?config.yaml
+```
+
+Verificar que tengamos cargada la politica con id 1 como indica la imagen.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1922.png?raw=true">
 
@@ -70,107 +140,264 @@
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1924.png?raw=true">
 
+Ir a **Hosts > Todos los hosts**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1925.png?raw=true">
+
+Seleccionar **node0X.opennova.pe** dándole click sobre el **nombre**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1926.png?raw=true">
 
+Seleccionar **Programar trabajo remoto**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1927.png?raw=true">
+
+En las opciones de trabajo remoto seleccionar:
+
+* Categoría de trabajo: **OpenSCAP**
+* Plantilla de trabajo: **Run OpenSCAP scans**
+
+darle **click** al boton **enviar**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1928.png?raw=true">
 
+Validar que la tarea **Run scan for all OpenSCAP policies on host** termine de manera **Exitosa**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1929.png?raw=true">
+
+**Validar que el Estado de la salida final sea el código 0**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1930.png?raw=true">
 
+Para revisar el informe generado ir a **Hosts > Informes**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1931.png?raw=true">
+
+Seleccionamos el equipo **node0X.opennova.pe** y darle **click** en **Informe completo**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1932.png?raw=true">
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1933.png?raw=true">
+Revisar el informe de cumplimiento OpenScap
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1933.PNG?raw=true">
+
+Revisar la seccion de **Compliance and Scoring** donde indica que hay **127 passed** y **129 failed**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1934.png?raw=true">
 
+Visualizar algunas secciones en **estado fail**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1935.png?raw=true">
+
+Visualizar algunas secciones en **estado pass**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1936.png?raw=true">
 
+
+Inspeccionar la tarea de **Install AIDE**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1937.png?raw=true">
+
+Dentro del contenido de **Install AIDE**, revisar las **opciones de corrección manual**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1938.png?raw=true">
 
+Revisar las opciones de **corrección vía ansible**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1939.png?raw=true">
+
+Procedemos a importar una plantilla ansible de remediación del perfil creado, ir a **Hosts > Job templates**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1940.png?raw=true">
 
+En la pagina de Plantillas de trabajo darle click al boton **Importar**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1941.png?raw=true">
+
+Seleccionar la plantilla a importar y darle click al boton **enviar**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1942.png?raw=true">
 
+Validar que tengamos la plantilla de trabajo **rhel7-playbook-cis**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1943.png?raw=true">
+
+Ir a la pagina de ejecución remota y seleccionar:
+
+* Categoría de trabajo: Ansible Playbook
+* Plantilla de trabajo: rhel7-playbook-cis
+
+y darle **click** al boton **Enviar**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1944.png?raw=true">
 
+Validar que la tarea rhel7-playbook-cis haya terminado de forma Exitosa.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1945.png?raw=true">
+
+Inspeccionar la salida del playbook para visualizar la cantidad de cambios de tipo OK, CHANGED y SKIPPED
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1946.png?raw=true">
 
+Generar un nuevo reporte de cumplimiento en la pagina de ejecución remota seleccionando:
+
+* Categoría de trabajo: OpenSCAP
+* Plantilla de trabajo: Run OpenSCAP scans
+
+y darle **click** al boton **Enviar**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1947.png?raw=true">
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1948.png?raw=true">
+Validar que la tarea finalice de manera Exitosa.
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1948.PNG?raw=true">
+
+En la pagina de **Informes de cumplimiento** verificar que aparece un **nuevo informe** y darle **click** a **Informe Completo**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1949.png?raw=true">
 
+Visualizar que es el perfil: **CIS Red Hat Enterprise Linux 7 Benchamark for level 2 - Server**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1950.png?raw=true">
+
+En la seccion de Compliance and Scoring verificar que hay **241 configuraciones en estado passed** y **15 en failed**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1951.png?raw=true">
 
+Inspeccionar las configuraciones con **estado fail** y discutir en la sesión.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1952.png?raw=true">
+
+Revisar otras tareas en **estado pass** y discutir en la sesión.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1953.png?raw=true">
 
 ## Gestión de políticas personalizadas Openscap en Red Hat Satellite. (Demostrativo)
 
+Para cargar políticas personalizadas ir a **Hosts > Tailoring Files**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1954.png?raw=true">
+
+En la pagina de **Archivos de personalización** darle click en **Nuevo archivo de personalización**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1955.png?raw=true">
 
+En la opción de Carga del archivo seleccionar la politica customizada en este caso **ssg-rhel7-ds-tailoring-custom-on-01**
+
+Y darle **click** al boton **Enviar**
+
+Esto lo podrá descargar vía:
+
+```
+# wget ftp://192.168.10.24/openscap/ssg-rhel7-ds-tailoring-custom-on-01
+```
+
+Si no esta disponible el comando wget utilizar:
+
+```
+# curl -O ftp://192.168.10.24/openscap/ssg-rhel7-ds-tailoring-custom-on-01
+```
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1956.png?raw=true">
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1957.png?raw=true">
+Validar que la politica personalizada de cumplimiento se haya creado de manera satisfactoria.
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1957.PNG?raw=true">
+
+En la pagina de **Políticas de cumplimiento** en **Hosts > Policies**, darle click en **Nueva politica de cumplimiento**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1958.png?raw=true">
 
+En **Opciones de implementacion** seleccionar **Ansible** y darle **siguiente**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1959.png?raw=true">
+
+En **Atributos de politica** ingresar el Name: **OpenSCAP-Custom-Policy01** darle **siguiente**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1960.png?raw=true">
 
+En las **SCAP Content** ingresar:
+
+* Contenido de SCAP: **Red Hat rhel7 default content**
+* Perfil XCCDF: **CIS Red Hat Enterprise Linux 7 Benchmark for level 2 server**
+* Contenido de SCAP: **ssg-rhel7-ds-tailoring-custom-on-01**
+* Contenido de SCAP: **Por default** CIS Red Hat Enterprise Linux 7 Benchmark for level 2 server
+
+darle click al boton **siguiente*
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1961.png?raw=true">
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1962.png?raw=true">
+En **Locations** seleccionar **Lima** y darle **siguiente**
+
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1962.PNG?raw=true">
+
+En **Organizations** seleccionar **OpenNova** y darle **siguiente**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1963.png?raw=true">
 
+En **Hostgroups** seleccionar: **HG_PROD_RHEL7_USER_1** y darle click en **Enviar**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1964.png?raw=true">
+
+Verificar que la politica se haya creado de manera satisfactoria y seleccionar la politica OpenSCAP-Policy01 para quitarle el grupo HG_PROD_RHEL7_USER_1, cada cliente solo debe estar linkeado a una politica de cumplimiento.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1965.png?raw=true">
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1966.png?raw=true">
+Quitar el HostGroup: **HG_PROD_RHEL7_USER_1** de la politica **OpenSCAP-Policy01** que se creo en la seccion anterior y darle click a **enviar**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1967.png?raw=true">
 
+En la pagina de Grupo de host **CONFIGURAR > GRUPO DE HOSTS** volver a correr **Run all Ansible roles** en el host group **HG_PROD_RHEL7_USER_1**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1968.png?raw=true">
+
+Verificar que la tarea **Run Ansible roles** verificar haya finalizado de forma **Exitosa**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1969.png?raw=true">
 
+Revisar la salida para identificar que se han realizado cambios.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1970.png?raw=true">
+
+Para probar la politica personalizada necesitamos desinstalar el componente de AIDE, en la pagina de ejecución de tareas remotas ejecutar lo siguiente:
+
+* Categoría de trabajo: **Ansible Playbook**
+* Plantilla de trabajo: **Uninstall aide**
+
+darle **click** al boton **Enviar**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1971.png?raw=true">
 
+Validar que la tarea Uninstall aide se haya ejecutado de forma Exitosa.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1972.png?raw=true">
+
+Validar la salida de la tarea para visualizar cambios.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1973.png?raw=true">
 
+Dentro del sistema operativo cliente **node0X.opennova.pe** verificar que se ha agregado otra politica con código 2 que hace referencia al perfil personalizado
+
+```
+# yum repolist
+# cat /etc/cron.d/foreman_scap_client_cron
+# cat /etc/foreman_scap_client?config.yaml
+```
+
+Para este ejercicio ejecutar desde el cliente lo siguiente:
+```
+# /usr/bin/foreman_scap_client ds 2 2>&1 | logger -t foreman_scap_client
+```
+
+Este ultimo comando lo puede copiar y pegar de la salida de:
+
+```
+cat /etc/cron.d/foreman_scap_client_cron
+```
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1974.png?raw=true">
+
+Verificar en la pagina de Informes de cumplimiento que se haya generado un nuevo informe con **2 leidos** **2 Errores** y darle click en **Informe completo**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1975.png?raw=true">
 
