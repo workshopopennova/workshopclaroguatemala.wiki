@@ -289,14 +289,16 @@ Y darle **click** al boton **Enviar**
 Esto lo podrá descargar vía:
 
 ```
-# wget ftp://192.168.10.24/openscap/ssg-rhel7-ds-tailoring-custom-on-01
+# wget ftp://192.168.10.124/openscap/ssg-rhel7-ds-tailoring-custom-on.xml
 ```
 
 Si no esta disponible el comando wget utilizar:
 
 ```
-# curl -O ftp://192.168.10.24/openscap/ssg-rhel7-ds-tailoring-custom-on-01
+# curl -O ftp://192.168.10.124/openscap/ssg-rhel7-ds-tailoring-custom-on.xml
 ```
+
+Esto puede renombrarlo a ssg-rhel7-ds-tailoring-custom-on-0X.xml o utilizarlo directamente.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1956.png?raw=true">
 
@@ -555,7 +557,7 @@ En tareas remotas ejecutar:
 #### 6. Con la información de la segunda seccion crear un Politica de cumplimiento personalizada  de nombre: **OpenSCAP-Custom-Policy01** , podra encontrar la politica en:
 
 ```
-# curl -O ftp://192.168.10.24/openscap/ssg-rhel7-ds-tailoring-custom-on-01
+# curl -O ftp://192.168.10.124/openscap/ssg-rhel7-ds-tailoring-custom-on.xml
 ```
 Pista
 
