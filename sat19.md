@@ -129,7 +129,7 @@ Dentro del sistema operativo cliente node0X.opennova.pe, validar los siguientes 
 ```
 # yum repolist
 # cat /etc/cron.d/foreman_scap_client_cron
-# cat /etc/foreman_scap_client?config.yaml
+# cat /etc/foreman_scap_client/config.yaml
 ```
 
 Verificar que tengamos cargada la politica con id 1 como indica la imagen.
@@ -339,7 +339,7 @@ En **Hostgroups** seleccionar: **HG_PROD_RHEL7_USER_1** y darle click en **Envia
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1964.png?raw=true">
 
-Verificar que la politica se haya creado de manera satisfactoria y seleccionar la politica OpenSCAP-Policy01 para quitarle el grupo HG_PROD_RHEL7_USER_1, cada cliente solo debe estar linkeado a una politica de cumplimiento.
+Verificar que la politica se haya creado de manera satisfactoria y seleccionar la politica **OpenSCAP-Policy01** para **quitarle** el grupo **HG_PROD_RHEL7_USER_1**, cada cliente solo debe estar linkeado a una politica de cumplimiento.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1965.png?raw=true">
 
@@ -349,15 +349,15 @@ Quitar el HostGroup: **HG_PROD_RHEL7_USER_1** de la politica **OpenSCAP-Policy01
 
 En la pagina de Grupo de host **CONFIGURAR > GRUPO DE HOSTS** volver a correr **Run all Ansible roles** en el host group **HG_PROD_RHEL7_USER_1**
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1968.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1969.png?raw=true">
 
 Verificar que la tarea **Run Ansible roles** verificar haya finalizado de forma **Exitosa**.
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1969.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1970.png?raw=true">
 
 Revisar la salida para identificar que se han realizado cambios.
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1970.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1971.png?raw=true">
 
 Para probar la politica personalizada necesitamos desinstalar el componente de AIDE, en la pagina de ejecución de tareas remotas ejecutar lo siguiente:
 
@@ -366,22 +366,21 @@ Para probar la politica personalizada necesitamos desinstalar el componente de A
 
 darle **click** al boton **Enviar**.
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1971.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1972.png?raw=true">
 
 Validar que la tarea Uninstall aide se haya ejecutado de forma Exitosa.
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1972.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1973.png?raw=true">
 
 Validar la salida de la tarea para visualizar cambios.
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1973.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1974.png?raw=true">
 
 Dentro del sistema operativo cliente **node0X.opennova.pe** verificar que se ha agregado otra politica con código 2 que hace referencia al perfil personalizado
 
 ```
-# yum repolist
 # cat /etc/cron.d/foreman_scap_client_cron
-# cat /etc/foreman_scap_client?config.yaml
+# cat /etc/foreman_scap_client/config.yaml
 ```
 
 Para este ejercicio ejecutar desde el cliente lo siguiente:
@@ -395,55 +394,118 @@ Este ultimo comando lo puede copiar y pegar de la salida de:
 cat /etc/cron.d/foreman_scap_client_cron
 ```
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1974.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1975.png?raw=true">
 
 Verificar en la pagina de Informes de cumplimiento que se haya generado un nuevo informe con **2 leidos** **2 Errores** y darle click en **Informe completo**
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1975.png?raw=true">
-
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1976.png?raw=true">
+
+Verificar que el informe de evaluación haya cargado de forma satisfactoria.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1977.png?raw=true">
 
+En la seccion de **Compliance and Scoring** validar que tengamos **2 passed** y **2 failed**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1978.png?raw=true">
+
+Desplegar las opciones de configuración para identificar las tareas en failed.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1979.png?raw=true">
 
+En la pagina de plantillas de trabajo **Importar** el archivo **install_aide.erb** y darle **click** click al boton **Enviar**.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1980.png?raw=true">
+
+Visualizar que la plantilla: **Install AIDE** este cargada de forma satisfactoria.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1981.png?raw=true">
 
+En la pagina de plantillas de trabajo **Importar** el archivo **build_and_test_aide_database.erb** y darle **click** click al boton **Enviar**.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1982.png?raw=true">
+
+Visualizar que la plantilla: **Build and Test Aide Database** este cargada de forma satisfactoria.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1983.png?raw=true">
 
+**Clonar** el recurso importado **Install Aide**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1984.png?raw=true">
+
+Cambiar el **nombre** por: **Install Aide User 01** y darle **click** al boton **enviar**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1985.png?raw=true">
 
+**Clonar** el recurso importado **Build and Test Aide Database**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1986.png?raw=true">
+
+Cambiar el **nombre** por: **Build and Test Aide Database User 01** y darle **click** al boton **enviar**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1987.png?raw=true">
 
+En la pagina de ejecución remota seleccionar:
+
+* Categoría de trabajo: **Ansible Playbook**
+* Plantilla de trabajo: **Install Aide User 01**
+
+darle **click** al boton **enviar**.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1988.png?raw=true">
+
+Validar que la tarea haya finalizado de forma **Exitosa**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1989.png?raw=true">
 
+Revisar la salida de la tarea para verificar cambios.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1990.png?raw=true">
+
+En la pagina de ejecución remota seleccionar:
+
+* Categoría de trabajo: **Ansible Playbook**
+* Plantilla de trabajo: **Build and Test Aide Database User 01**
+
+darle **click** al boton **enviar**.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1991.png?raw=true">
 
+Validar que la tarea haya finalizado de forma **Exitosa**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1992.png?raw=true">
+
+Revisar la salida de la tarea para verificar cambios.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1993.png?raw=true">
 
+Dentro del sistema operativo cliente **node0X.opennova.pe** ejecutar una nueva revisión de cumplimiento
+
+Para este ejercicio ejecutar desde el cliente lo siguiente:
+```
+# /usr/bin/foreman_scap_client ds 2 2>&1 | logger -t foreman_scap_client
+```
+
+Este ultimo comando lo puede copiar y pegar de la salida de:
+
+```
+cat /etc/cron.d/foreman_scap_client_cron
+```
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1994.png?raw=true">
+
+Verificar en la pagina de Informes de cumplimiento que se haya generado un nuevo informe con **4 leidos** **0 Errores** y darle click en **Informe completo**
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1995.png?raw=true">
 
+Verificar que el **reporte de evaluación Openscap** cargue de manera satisfactoria.
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1996.png?raw=true">
 
+En la seccion de **Compliance and Scoring** validar que hay **4 passed al 100%**
+
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1997.png?raw=true">
+
+Desplegar las tareas y verificar que todas estén en estado passed.
 
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1998.png?raw=true">
 
