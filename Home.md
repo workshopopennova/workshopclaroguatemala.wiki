@@ -11,13 +11,13 @@
 <br>
 
 ### **Turno Mañana**
-| Nombre | Satellite User | Estación | IP |User | 
-| --- | --- | --- | --- | --- | 
-|Marioe Quezada  |   mquezada  | client03  | 192.168.10.193|   root |
-|Oscar Ponce  |  oponce   | client04  | 192.168.10.194|   root |
-|Melvin Hernández    | mhernandez    | client05  | 192.168.10.195|  root|
-|Roberto Lazo     |  rlazo   | client06  | 192.168.10.196|  root |
-|Dany Perez     |   dperez  | client07  | 192.168.10.197|  root|
+| Nombre | Satellite User | Estación | IP Client | Estación | IP Node RHEL7 | User | 
+| --- | --- | --- | --- | --- | --- | --- |
+|Marioe Quezada  |   mquezada  | client03  | 192.168.10.193| node03  |192.168.10.213 |  root |
+|Oscar Ponce  |  oponce   | client04  | 192.168.10.194| node04  |192.168.10.214 |  root |
+|Melvin Hernández    | mhernandez    | client05  | 192.168.10.195| node05  |192.168.10.215 | root|
+|Roberto Lazo     |  rlazo   | client06  | 192.168.10.196| node06  |192.168.10.216 | root |
+|Dany Perez     |   dperez  | client07  | 192.168.10.197| node07  |192.168.10.217 | root|
 
 ### **Turno Tarde**
 | Nombre | Satellite User | Estación | IP | User |
