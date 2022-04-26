@@ -26,5 +26,28 @@ Hay muchos métodos de aprovisionamiento. Por ejemplo, puede usar el Capsule int
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2760.png?raw=true">
 
 
-## Aprovisionamiento por Red Hat Satellite. (Teoria)
+## Creacion de recursos para aprovisionamiento. (Demostrativo)
+
+Para el despliegue de sistemas operativos via Red Hat Satellite se deben habilitar la funcion de provisioning ademas de parametros de instalacion de recursos de red, por ejemplo se presenta un ejemplo de parametros
+
+´´´
+# satellite-installer \
+--foreman-proxy-dhcp true \
+--foreman-proxy-dhcp-managed true \
+--foreman-proxy-dhcp-gateway "192.168.20.123" \
+--foreman-proxy-dhcp-interface "ens224" \
+--foreman-proxy-dhcp-nameservers "192.168.20.123" \
+--foreman-proxy-dhcp-range "192.168.20.10 192.168.20.110" \
+--foreman-proxy-dhcp-server "192.168.20.123" \
+--foreman-proxy-dns true \
+--foreman-proxy-dns-managed true \
+--foreman-proxy-dns-forwarders "192.168.10.120" \
+--foreman-proxy-dns-reverse "20.168.192.in-addr.arpa" \
+--foreman-proxy-dns-server "192.168.20.123" \
+--foreman-proxy-dns-zone "opennovalabs.pe" \
+--foreman-proxy-tftp true \
+--foreman-proxy-tftp-managed true
+´´´
+
+
 
