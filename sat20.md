@@ -49,5 +49,43 @@ Para el despliegue de sistemas operativos via Red Hat Satellite se deben habilit
 --foreman-proxy-tftp-managed true
 ```
 
+Ademas de la habilitacion de las opciones de instalacion de Satellite, se requiere la activacion y sincronizacion de repositorios RPMs y Kickstarts de algun sistema operativo, por ejemplo aqui estan los repositorio de RHEL 8.5
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2761.png?raw=true">
+
+Luego creamos un entorno destinado al despliegue de sistemas para el alumno X
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2762.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2763.png?raw=true">
+
+Nombramos el ENV con el nombre Deploy-User-<strong>X</strong>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2764.png?raw=true">
+
+Ahora creamos un CV destinado a los despliegues
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2765.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2766.png?raw=true">
+
+Nombramos el CV como CV_Deploy_User_<strong>X</strong>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2767.png?raw=true">
+
+Nos aseguramos que se encuentren habilitados los repositorios de
+
+<br>Red Hat Enterprise Linux 8 for x86_64 - AppStream Kickstart 8.5
+<br>Red Hat Enterprise Linux 8 for x86_64 - AppStream RPMs 8
+<br>Red Hat Enterprise Linux 8 for x86_64 - BaseOS Kickstart 8.5
+<br>Red Hat Enterprise Linux 8 for x86_64 - BaseOS RPMs 8
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
+/sat/2768.png?raw=true">
+
+Con los repositorio habilitados, publicamos una nueva version del CV
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
+/sat/2769.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
+/sat/2770.png?raw=true">
+
+
+
+
+
+
+
 
 
