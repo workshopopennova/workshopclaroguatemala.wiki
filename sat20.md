@@ -30,7 +30,7 @@ Hay muchos métodos de aprovisionamiento. Por ejemplo, puede usar el Capsule int
 
 Para el despliegue de sistemas operativos via Red Hat Satellite se deben habilitar la funcion de provisioning ademas de parametros de instalacion de recursos de red, por ejemplo se presenta un ejemplo de parametros
 
-´´´
+```
 # satellite-installer \
 --foreman-proxy-dhcp true \
 --foreman-proxy-dhcp-managed true \
@@ -47,7 +47,7 @@ Para el despliegue de sistemas operativos via Red Hat Satellite se deben habilit
 --foreman-proxy-dns-zone "opennovalabs.pe" \
 --foreman-proxy-tftp true \
 --foreman-proxy-tftp-managed true
-´´´
+```
 
 
 
