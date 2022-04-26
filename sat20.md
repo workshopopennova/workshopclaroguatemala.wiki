@@ -149,3 +149,21 @@ Con su sesion SSH a deployX+100 use los siguientes comandos para analizar el sis
 # cat /root/anaconda-ks.cfg
 ```
 ## Despliegue de sistemas operativos RHEL customizado- Metodo manual. (Demostrativo)
+
+<h2>Que es un Kickstart?</h2>
+Un archivo kickstart es un archivo de texto simple que contiene información de configuración para una instalación de Red Hat Enterprise Linux. El sistema lee esta información de configuración en el momento del arranque y lleva a cabo el proceso de instalación sin más información por su parte.
+
+<h2>Elementos basicos de un kickstart</h2>
+<br>Idioma.
+<br>Metodo de instalacion.
+<br>Especificación del dispositivo (si se necesita un dispositivo para realizar la instalación)
+<br>Configuración del teclado.
+<br>La palabra clave de actualización.
+<br>Configuración del cargador de arranque.
+
+El proceso de instalación de Red Hat Enterprise Linux escribe automáticamente un archivo Kickstart que contiene la configuración del sistema instalado. Este archivo siempre se guarda como /root/anaconda-ks. cfg
+
+```
+# cat /root/anaconda-ks.cfg
+```
+
