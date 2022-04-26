@@ -72,12 +72,10 @@ Nos aseguramos que se encuentren habilitados los repositorios de
 <br>Red Hat Enterprise Linux 8 for x86_64 - AppStream RPMs 8
 <br>Red Hat Enterprise Linux 8 for x86_64 - BaseOS Kickstart 8.5
 <br>Red Hat Enterprise Linux 8 for x86_64 - BaseOS RPMs 8
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2768.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2768.png?raw=true">
 
 Con los repositorio habilitados, publicamos una nueva version del CV
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2769.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2769.png?raw=true">
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
 /sat/2770.png?raw=true">
 
