@@ -151,9 +151,11 @@ Con su sesion SSH a deployX+100 use los siguientes comandos para analizar el sis
 ## Despliegue de sistemas operativos RHEL customizado- Metodo manual. (Demostrativo)
 
 <strong>Que es un Kickstart?</strong>
+
 Un archivo kickstart es un archivo de texto simple que contiene información de configuración para una instalación de Red Hat Enterprise Linux. El sistema lee esta información de configuración en el momento del arranque y lleva a cabo el proceso de instalación sin más información por su parte.
 
 <strong>Elementos basicos de un kickstart</strong>
+
 <br>Idioma.
 <br>Metodo de instalacion.
 <br>Especificación del dispositivo (si se necesita un dispositivo para realizar la instalación)
@@ -162,9 +164,28 @@ Un archivo kickstart es un archivo de texto simple que contiene información de 
 <br>Configuración del cargador de arranque.
 
 <strong>Donde se registra un kickstart</strong>
+
 El proceso de instalación de Red Hat Enterprise Linux escribe automáticamente un archivo Kickstart que contiene la configuración del sistema instalado. Este archivo siempre se guarda como /root/anaconda-ks. cfg
 
 ```
 # cat /root/anaconda-ks.cfg
 ```
+
+En el servidor Satellite, vamos a la seccion de HOST > PLANTILLAS DE APROVISIONAMIENTO
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2785.png?raw=true">
+
+Buscamos la plantilla Kickstart default y la clonamos
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2786.png?raw=true">
+
+Nombramos la plantilla como Kickstart default <strong>User X</strong>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2787.png?raw=true">
+
+Asociamos la plantilla a la version RHEL 8.5
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2788.png?raw=true">
+
+Enviamos la plantilla nueva a la ubicacion Lima y organizacion OpenNova
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2789.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2790.png?raw=true">
+
+
 
