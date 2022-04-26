@@ -1,4 +1,4 @@
-<h1>Gestión de Políticas de Seguridad Openscap</h1>
+<h1>Gestión de Aprovisionamiento</h1>
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat100.png?raw=true"></p>
 <p>
 <strong>Meta:</strong>
