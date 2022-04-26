@@ -137,7 +137,7 @@ En ese caso enviar el boton de ALT+CONTROL+DELETE
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2758.png?raw=true">
 
 Si en caso el error persista, retornar en el snapshot VACIO y enviar el boton ALT+CONTROL+DELETE
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2759.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2760.png?raw=true">
 
 
 
