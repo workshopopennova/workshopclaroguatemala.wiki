@@ -139,22 +139,13 @@ En ese caso enviar el boton de ALT+CONTROL+DELETE
 Si en caso el error persista, retornar en el snapshot VACIO y enviar el boton ALT+CONTROL+DELETE
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2759.png?raw=true">
 
+Una vez finalizado la instalacion, conectese a su equipo clientX y desde el ejecute el comando SSH para conectarse a su equipo deployX+100
 
+Con su sesion SSH a deployX+100 use los siguientes comandos para analizar el sistema
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+```
+# cat /etc/redhat-release
+# df -h
+# cat /root/anaconda-ks.cfg
+```
+## Despliegue de sistemas operativos RHEL customizado- Metodo manual. (Demostrativo)
