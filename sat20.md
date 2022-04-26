@@ -90,10 +90,10 @@ Para iniciar el despliegue de un sistema RHEL de forma manual, necesitamos un pa
 
 Para iniciar el despliegue, usaremos la VM deploy1X, para acceder a esta VM primero debemos agregar en el sistema cliente donde se ejecuta la VPN el nombre <strong>vcenter.opennova.pe</strong> asociado a la ip <strong>192.168.0.122</strong> donde ingresaremos:
 
-https://vcenter.opennova.pe/
-Cliente HTML
-Usuario: vmware@vsphere.local
-Contraseña: RedHat123$
+<br>https://vcenter.opennova.pe/
+<br>Cliente HTML
+<br>Usuario: vmware@vsphere.local
+<br>Contraseña: RedHat123$
 
 En la vista de VMs y Templates, tendra acceso a la carpeta OPENNOVA > WORKSHOP CLARO > DEPLOY donde encontrara las VMs destinadas al capitulo, ubique sus VMs designadas (deploy1X y deploy2X), ud tendra los permisos de enceder apagar y revertir en el snapshop/instantanea VACIO, permisos suficientes para el desarrollo.
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2773.png?raw=true">
