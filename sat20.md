@@ -23,10 +23,7 @@ El aprovisionamiento es un proceso que comienza con una máquina física o virtu
 
 Hay muchos métodos de aprovisionamiento. Por ejemplo, puede usar el Capsule integrado de Satellite Server o un Capsule Server externo para aprovisionar hosts bare metal utilizando métodos basados ​​en PXE y no basados ​​en PXE. También puede aprovisionar instancias en la nube de proveedores específicos a través de sus API. Estos métodos de aprovisionamiento son parte del ciclo de vida de la aplicación Red Hat Satellite para crear, administrar y actualizar hosts.
 
-
-Para ver las políticas cargadas ir a **Hosts > SCAP contents**
-
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/sat1900.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2760.png?raw=true">
 
 Podrá visualizar **políticas de seguridad** en contenido **scap** para **Red Hat Enterprise Linux 6,7 y 8**
 
