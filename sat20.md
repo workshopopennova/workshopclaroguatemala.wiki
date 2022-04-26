@@ -18,7 +18,11 @@
 </p>
 </p>
 
-## Gestión de políticas de seguridad completas Openscap en Red Hat Satellite. (Demostrativo)
+## Aprovisionamiento por Red Hat Satellite. (Teoria)
+El aprovisionamiento es un proceso que comienza con una máquina física o virtual y finaliza con un sistema operativo completamente configurado y listo para usar. Con Red Hat Satellite, puede definir y automatizar el aprovisionamiento detallado para una gran cantidad de hosts.
+
+Hay muchos métodos de aprovisionamiento. Por ejemplo, puede usar el Capsule integrado de Satellite Server o un Capsule Server externo para aprovisionar hosts bare metal utilizando métodos basados ​​en PXE y no basados ​​en PXE. También puede aprovisionar instancias en la nube de proveedores específicos a través de sus API. Estos métodos de aprovisionamiento son parte del ciclo de vida de la aplicación Red Hat Satellite para crear, administrar y actualizar hosts.
+
 
 Para ver las políticas cargadas ir a **Hosts > SCAP contents**
 
