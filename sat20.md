@@ -76,14 +76,11 @@ Nos aseguramos que se encuentren habilitados los repositorios de
 
 Con los repositorio habilitados, publicamos una nueva version del CV
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2769.png?raw=true">
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2770.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2770.png?raw=true">
 
 Promobbemos el CV a nuestro ENV
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2771.png?raw=true">
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2772.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2771.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2772.png?raw=true">
 
 Con el ENV y el CV creado podemos realizar un despliegue customizado de un sistema operativo RHEL8.5
 
@@ -99,63 +96,48 @@ Usuario: vmware@vsphere.local
 Contraseña: RedHat123$
 
 En la vista de VMs y Templates, tendra acceso a la carpeta OPENNOVA > WORKSHOP CLARO > DEPLOY donde encontrara las VMs destinadas al capitulo, ubique sus VMs designadas (deploy1X y deploy2X), ud tendra los permisos de enceder apagar y revertir en el snapshop/instantanea VACIO, permisos suficientes para el desarrollo.
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2773.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2773.png?raw=true">
 
 Para crear el depligue, vamos a HOST > CREAR HOST
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2774.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2774.png?raw=true">
 
 Ingresamos el nombre de nuestro sistema deploy1X referenciando los datos en la imagen y el ENV y CV propio
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2775.png?raw=true">
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2776.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2775.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2776.png?raw=true">
 
 En la seccion de sistema operativo seleccionamos RHEL 8.5 de 64 bits con la opcion de contenido sincronizado
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2777.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2777.png?raw=true">
 
 Mantenemos la tabla de particiones Kickstar Default, ingresamos una clave de root y guardamos
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2778.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2778.png?raw=true">
 
 En la seccion de Intefaces editamos la interface disponible
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2779.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2779.png?raw=true">
 
 Ingresamos los datos de red de nuestro sistema donde la IP recomendada es 192.168.20.<strong>100+X</strong> donde el dato mas importante es la MAC-ADDRESS de la VM que fue destinada a este despliegue
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2780.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2780.png?raw=true">
 
 Enviamos la instalacion
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2781.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2781.png?raw=true">
 
 En caso de ingresar los datos correctamente su host se creara, en caso contrario el sistema indicara que datos corregir
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2782.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2782.png?raw=true">
 
 En la cosola de vmware con los datos proporcionados, encendemos nuestro sistema virtual deploy100+X y en las acciones, encendemos el equipo
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2783.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2783.png?raw=true">
 
 Podemos monitorear la instalacion con la consola de vmware
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2784.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2784.png?raw=true">
 
 <strong>NOTA</strong>
 Podria tener el siguiente error
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2757.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2757.png?raw=true">
 
 En ese caso enviar el boton de ALT+CONTROL+DELETE
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2758.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2758.png?raw=true">
 
 Si en caso el error persista, retornar en el snapshot VACIO y enviar el boton ALT+CONTROL+DELETE
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images
-/sat/2759.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2759.png?raw=true">
 
 
 
