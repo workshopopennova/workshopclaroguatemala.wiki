@@ -277,7 +277,7 @@ Otro forma de aprovisionar sistemas es a traves de HOST-GROUPS, para ello ingres
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2793.png?raw=true">
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2794.png?raw=true">
 
-Resitramos el Host-Group con el nombre HG_DEPLOY_USER_X que apunte a los recursos creados previamente
+Registramos el Host-Group con el nombre HG_DEPLOY_USER_X que apunte a los recursos creados previamente
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2795.png?raw=true">
 
 Registramos los parametros de red para que apunten al dominio opennovalabs.pe
