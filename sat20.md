@@ -306,7 +306,7 @@ Encendemos la virtual y seleccionamos la opcion de arranque FOREMAN DISCOVERY IM
 Esperamos que el sistema arranque de forma exitosa en modo discovery
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2803.png?raw=true">
 
-En cuanto el sistema termine de iniciar en modo discovery, ir a HOST > DISCOVERED HOSTS y buscar nuestro sistema, recordar que el sistema se autonombrara como mac-<MAC-ADDRESS DE LA VM>, seleccionarlo y aprovisionar
+En cuanto el sistema termine de iniciar en modo discovery, ir a HOST > DISCOVERED HOSTS y buscar nuestro sistema, recordar que el sistema se autonombrara como mac-MAC_ADDRESS, seleccionarlo y aprovisionar
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2804.png?raw=true">
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2805.png?raw=true">
 
