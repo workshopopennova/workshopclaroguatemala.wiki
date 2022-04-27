@@ -26,7 +26,7 @@ Hay muchos métodos de aprovisionamiento. Por ejemplo, puede usar el Capsule int
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2760.png?raw=true">
 
 
-## Creacion de recursos para aprovisionamiento. (Demostrativo)
+## Creacion de recursos para aprovisionamiento - 1ra parte. (Demostrativo)
 
 Para el despliegue de sistemas operativos via Red Hat Satellite se deben habilitar la funcion de provisioning ademas de parametros de instalacion de recursos de red, por ejemplo se presenta un ejemplo de parametros
 
@@ -247,6 +247,24 @@ Recuerde asociar el depliegue con la IP 192.168.20.200+X y referenciar la MAC-AD
 ```
 
 Compare el sistema deploy100+X con el sistema deploy200+X
+
+## Creacion de recursos para aprovisionamiento - 2da parte. (Demostrativo)
+
+Otro forma de aprivionar sistemas es a traves de HOST-GROUPS, para ello ingresamos a la seccion CONFIGURAR - GRUPOS DE HOST
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2793.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2794.png?raw=true">
+
+Resitramos el Host-Group con el nombre HG_DEPLOY_USER_X que apunte a los recursos creados previamente
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2795.png?raw=true">
+
+Registramos los parametros de red para que apunten al dominio opennovalabs.pe
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2796.png?raw=true">
+
+Los parametros de sistema operativo deberan apuntar al RHEL 8.5 y la tabla de particiones custom
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2797.png?raw=true">
+
+
+
 
 <p><br><a href="sat">volver</a></p>
 
