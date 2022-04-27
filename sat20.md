@@ -21,6 +21,7 @@
 ### **Tabla de direcciones MAC**
 
 |Sistema 01|MAC-ADDRESS|Sistema 02|MAC-ADDRESS|
+| --- | --- | --- | --- |
 |deploy101|00:50:56:82:a4:1a|deploy201|00:50:56:82:57:f5|
 |deploy102|00:50:56:82:bb:80|deploy202|00:50:56:82:66:68|
 |deploy103|00:50:56:82:86:13|deploy203|00:50:56:82:8e:85|
