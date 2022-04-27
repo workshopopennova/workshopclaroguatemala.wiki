@@ -263,6 +263,40 @@ Registramos los parametros de red para que apunten al dominio opennovalabs.pe
 Los parametros de sistema operativo deberan apuntar al RHEL 8.5 y la tabla de particiones custom
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2797.png?raw=true">
 
+Seleccionamos la ubicacion Lima
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2798.png?raw=true">
+
+Seleccionamos la organizacion OpenNova y guardamos los cambios
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2799.png?raw=true">
+
+Borramos el equipo deploy100+X en la seccion de HOSTS
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2800.png?raw=true">
+
+Revertimos el snapshot de la virtual a VACIO
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2801.png?raw=true">
+
+Encendemos la virtual y seleccionamos la opcion de arranque FOREMAN DISCOVERY IMAGE
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2802.png?raw=true">
+
+Esperamos que el sistema arranque de forma exitosa en modo discovery
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2803.png?raw=true">
+
+En cuanto el sistema termine de iniciar en modo discovery, ir a HOST > DISCOVERED HOSTS y buscar nuestro sistema, recordar que el sistema se autonombrara como mac-<MAC-ADDRESS DE LA VM>, seleccionarlo y aprovisionar
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2804.png?raw=true">
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2805.png?raw=true">
+
+Seleccionamos el HG creado en pasos previos y monitoreamos el despliegue
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2806.png?raw=true">
+
+El sistema debera auto-aprovisionarse con los datos del HG aunque su hostname e IP estara asociado a paramtros dinamicos, use la consola de vmware para setear los datos de red y hostname.
+
+En caso de presentarse errores de despiegue, recordar usar los botones ALT+CTRL+DEL y REVERT-SNAPSHOT
+
+
+
+
+
+
 
 
 
