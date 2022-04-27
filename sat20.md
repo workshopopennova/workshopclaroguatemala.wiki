@@ -305,7 +305,7 @@ En caso de presentarse errores de despiegue, recordar usar los botones ALT+CTRL+
 <br>
 
 <br><strong>Despliegue el sistema deploy200+X con los siguientes requerimientos</strong>
-<br>Cree un HG HG_PLEOY_USER_X que agrupe todos los recursos necesarios para una instalacion a traves de la opcion de FOREMAN DISCOVERY
+<br>Cree un HG HG_DEPLOY_USER_X que agrupe todos los recursos necesarios para una instalacion a traves de la opcion de FOREMAN DISCOVERY
 <br>Despliegue el sistema deploy 200+X con la opciones de FOREMAN DISCOVERY
 
 <br><strong>Use los recursos de vmware deploy100+X y deploy200+X</strong>
