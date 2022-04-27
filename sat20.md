@@ -6,12 +6,12 @@
 </p>
 <p>
 <strong>Objetivos:</strong>
-<br>- Identificación y administración de cumplimiento de políticas Openscap en Red Hat Satellite (Demostración)
+<br>- Desplegar sistemas operativos a traves de Red Hat Satellite (Demostración)
 </p>
 <p>
 <strong>Secciones:</strong>
-<br>- Gestión de políticas de seguridad completas Openscap en Red Hat Satellite. (Demostrativo)
-<br>- Gestión de políticas personalizadas Openscap en Red Hat Satellite. (Demostrativo)
+<br>- Despliegue de sistemas customizados. (Demostrativo)
+<br>- Despliegue a traves de perfiles de aprovisionamiento. (Demostrativo)
 </p>
 <p>
 <strong>Laboratorios:</strong>
