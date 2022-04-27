@@ -292,12 +292,27 @@ Seleccionamos el HG creado en pasos previos y monitoreamos el despliegue
 
 El sistema debera auto-aprovisionarse con los datos del HG aunque su hostname e IP estara asociado a paramtros dinamicos, use la consola de vmware para setear los datos de red y hostname.
 
-En caso de presentarse errores de despiegue, recordar usar los botones ALT+CTRL+DEL y REVERT-SNAPSHOT
+En caso de presentarse errores de despiegue, recordar usar los botones ALT+CTRL+DEL y REVERTIR-SNAPSHOT
 
+# Laboratorio de la Unidad
+<br><strong>Despliegue el sistema deploy100+X con los siguientes requerimientos</strong>
+<br>Cree el Lifecycle environment Deploy-User-X
+<br>Cree el CV environment CV_Deploy_User_X
+<br>Registre en el CV los repositorios necesarios para el despliegue del sistema RHEL 8.5
+<br>Cree una tabla de particiones similar al ejemplo presentado al instructor con el nombre Kickstar default User X
+<br>Apoyandose en la MAC-ADDRESS de su equipo deploy100+X envie la instalacion customizada
+<br>El sistema debera tener la IP 192.168.20.100+X
+<br>
 
+<br><strong>Despliegue el sistema deploy200+X con los siguientes requerimientos</strong>
+<br>Cree un HG HG_PLEOY_USER_X que agrupe todos los recursos necesarios para una instalacion a traves de la opcion de FOREMAN DISCOVERY
+<br>Despliegue el sistema deploy 200+X con la opciones de FOREMAN DISCOVERY
 
-
-
+<br><strong>Use los recursos de vmware deploy100+X y deploy200+X</strong>
+<br>https://vcenter.opennova.pe/
+<br>Cliente HTML
+<br>Usuario: vmware@vsphere.local
+<br>Contraseña: RedHat123$
 
 
 
