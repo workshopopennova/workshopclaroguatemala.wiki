@@ -273,7 +273,7 @@ Compare el sistema deploy100+X con el sistema deploy200+X
 
 ## Creacion de recursos para aprovisionamiento - 2da parte. (Demostrativo)
 
-Otro forma de aprivionar sistemas es a traves de HOST-GROUPS, para ello ingresamos a la seccion CONFIGURAR - GRUPOS DE HOST
+Otro forma de aprovisionar sistemas es a traves de HOST-GROUPS, para ello ingresamos a la seccion CONFIGURAR - GRUPOS DE HOST
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2793.png?raw=true">
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2794.png?raw=true">
 
