@@ -146,6 +146,7 @@ Con su sesion SSH a deployX+100 use los siguientes comandos para analizar el sis
 ```
 # cat /etc/redhat-release
 # df -h
+# rpm -qa | grep kernel
 # cat /root/anaconda-ks.cfg
 ```
 ## Despliegue de sistemas operativos RHEL customizado- Metodo manual. (Demostrativo)
@@ -171,7 +172,7 @@ El proceso de instalación de Red Hat Enterprise Linux escribe automáticamente 
 # cat /root/anaconda-ks.cfg
 ```
 
-En el servidor Satellite, vamos a la seccion de HOST > PLANTILLAS DE APROVISIONAMIENTO
+En el servidor Satellite, vamos a la seccion de HOST > TABLAS DE PARTICIONES
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2785.png?raw=true">
 
 Buscamos la plantilla Kickstart default y la clonamos
@@ -180,12 +181,69 @@ Buscamos la plantilla Kickstart default y la clonamos
 Nombramos la plantilla como Kickstart default <strong>User X</strong>
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2787.png?raw=true">
 
-Asociamos la plantilla a la version RHEL 8.5
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2788.png?raw=true">
-
 Enviamos la plantilla nueva a la ubicacion Lima y organizacion OpenNova
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2788.png?raw=true">
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2789.png?raw=true">
+
+Reingresamos a la plantilla y modificamos las lineas
+
+```
+zerombr
+clearpart --all --initlabel
+autopart <%= host_param('autopart_options') %>
+```
+
+Por las lineas siguientes y guardar los cambios
+```
+%packages
+@^minimal-environment
+kexec-tools
+vim
+net-tools
+zip
+unzip
+kernel-devel
+kernel-headers
+%end
+
+
+ignoredisk --only-use=sda
+# Partition clearing information
+clearpart --none --initlabel
+# Disk partitioning information
+part pv.116 --fstype="lvmpv" --ondisk=sda --size=18440
+part /boot --fstype="xfs" --ondisk=sda --size=1024
+volgroup rhel --pesize=4096 pv.116
+logvol /opt --fstype="xfs" --size=5120 --name=opt --vgname=rhel
+logvol / --fstype="xfs" --size=6144 --name=root --vgname=rhel
+logvol /var --fstype="xfs" --size=5120 --name=var --vgname=rhel
+logvol swap --fstype="swap" --size=2047 --name=swap --vgname=rhel
+
+%post 
+echo "net.ipv4.ip_forward = 1" >> /etc/sysctl.conf
+%end
+```
+
+Discuta con el instructor el cambio en la plantilla
+
+Por ultimo, debera modificar las propiedades del sistema RHEL 8.5 para ser desplegado por esa plantilla. ingresar a HOST > SISTEMA OPERATIVO
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2790.png?raw=true">
+
+Editamos el sistema RHEL 8.5 y en tablas de particiones agregamos el Kickstart default User X
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2791.png?raw=true">
+
+Con estos cambios podemos desplegar el sistema deploy200+X pero haciendo el siguiente cambio
+
+Recuerde asociar el depliegue con la IP 192.168.20.200+X y referenciar la MAC-ADDRESS de su VM. Podria tener los mismo errores del primer despliegue, al finalizar el despliegue valide su sistema usando los siguientes comandos
+
+```
+# cat /etc/redhat-release
+# df -h
+# rpm -qa | grep kernel
+# cat /root/anaconda-ks.cfg
+```
+
+Compare el sistema deploy100+X con el sistema deploy200+X
 
 
 
