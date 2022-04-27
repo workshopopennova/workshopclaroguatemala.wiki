@@ -18,6 +18,28 @@
 </p>
 </p>
 
+### **Tabla de direcciones MAC**
+
+|Sistema 01|MAC-ADDRESS|Sistema 02|MAC-ADDRESS|
+|deploy101|00:50:56:82:a4:1a|deploy201|00:50:56:82:57:f5|
+|deploy102|00:50:56:82:bb:80|deploy202|00:50:56:82:66:68|
+|deploy103|00:50:56:82:86:13|deploy203|00:50:56:82:8e:85|
+|deploy104|00:50:56:82:ce:19|deploy204|00:50:56:82:48:a3|
+|deploy105|00:50:56:82:3c:42|deploy205|00:50:56:82:03:d5|
+|deploy106|00:50:56:82:be:1d|deploy206|00:50:56:82:e8:26|
+|deploy107|00:50:56:82:7f:ff|deploy207|00:50:56:82:22:0b|
+|deploy108|00:50:56:82:ea:4a|deploy208|00:50:56:82:75:7e|
+|deploy109|00:50:56:82:59:38|deploy209|00:50:56:82:c4:f9|
+|deploy110|00:50:56:82:04:26|deploy210|00:50:56:82:f5:05|
+|deploy111|00:50:56:82:83:2f|deploy211|00:50:56:82:0f:8f|
+|deploy112|00:50:56:82:ed:ee|deploy212|00:50:56:82:02:e1|
+|deploy113|00:50:56:82:85:ee|deploy213|00:50:56:82:5e:5f|
+|deploy114|00:50:56:82:95:aa|deploy214|00:50:56:82:0a:51|
+|deploy115|00:50:56:82:a8:40|deploy215|00:50:56:82:38:e5|
+
+
+
+
 ## Aprovisionamiento por Red Hat Satellite. (Teoria)
 El aprovisionamiento es un proceso que comienza con una máquina física o virtual y finaliza con un sistema operativo completamente configurado y listo para usar. Con Red Hat Satellite, puede definir y automatizar el aprovisionamiento detallado para una gran cantidad de hosts.
 
