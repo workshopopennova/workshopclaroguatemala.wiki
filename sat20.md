@@ -147,6 +147,7 @@ Con su sesion SSH a deployX+100 use los siguientes comandos para analizar el sis
 # cat /etc/redhat-release
 # df -h
 # rpm -qa | grep kernel
+# sysctl -p
 # cat /root/anaconda-ks.cfg
 ```
 ## Despliegue de sistemas operativos RHEL customizado- Metodo manual. (Demostrativo)
@@ -240,6 +241,7 @@ Recuerde asociar el depliegue con la IP 192.168.20.200+X y referenciar la MAC-AD
 # cat /etc/redhat-release
 # df -h
 # rpm -qa | grep kernel
+# sysctl -p
 # cat /root/anaconda-ks.cfg
 ```
 
