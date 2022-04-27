@@ -308,6 +308,8 @@ En caso de presentarse errores de despiegue, recordar usar los botones ALT+CTRL+
 <br>Cree un HG HG_DEPLOY_USER_X que agrupe todos los recursos necesarios para una instalacion a traves de la opcion de FOREMAN DISCOVERY
 <br>Despliegue el sistema deploy 200+X con la opciones de FOREMAN DISCOVERY
 
+<br><strong>Cuando termine de desplegar los equipos, registrelos en su HG del ambienete de produccion creado en sesiones anteriores</strong>
+
 <br><strong>Use los recursos de vmware deploy100+X y deploy200+X</strong>
 <br>https://vcenter.opennova.pe/
 <br>Cliente HTML
