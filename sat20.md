@@ -269,7 +269,9 @@ Seleccionamos la ubicacion Lima
 Seleccionamos la organizacion OpenNova y guardamos los cambios
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2799.png?raw=true">
 
-Borramos el equipo deploy100+X en la seccion de HOSTS
+## Despliegue de sistemas operativos RHEL - Discovered Hosts. (Demostrativo)
+
+Con el HG creado, recuperamos un sistema anteior borrando el equipo deploy100+X en la seccion de HOSTS
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2800.png?raw=true">
 
 Revertimos el snapshot de la virtual a VACIO
