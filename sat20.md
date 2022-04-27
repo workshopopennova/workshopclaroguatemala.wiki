@@ -51,7 +51,7 @@ Hay muchos métodos de aprovisionamiento. Por ejemplo, puede usar el Capsule int
 
 ## Creacion de recursos para aprovisionamiento - 1ra parte. (Demostrativo)
 
-Para el despliegue de sistemas operativos via Red Hat Satellite se deben habilitar la funcion de provisioning ademas de parametros de instalacion de recursos de red, por ejemplo se presenta un ejemplo de parametros
+Para el despliegue de sistemas operativos via Red Hat Satellite se deben habilitar la funcion de provisioning ademas de parametros de instalacion de recursos de red, por ejemplo se presenta una customizacion de parametros
 
 ```
 # satellite-installer \
