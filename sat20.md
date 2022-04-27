@@ -186,7 +186,7 @@ Enviamos la plantilla nueva a la ubicacion Lima y organizacion OpenNova
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2788.png?raw=true">
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2789.png?raw=true">
 
-Reingresamos a la plantilla y modificamos las lineas
+Reingresamos a la plantilla y reemplazamos las lineas
 
 ```
 zerombr
@@ -247,5 +247,5 @@ Recuerde asociar el depliegue con la IP 192.168.20.200+X y referenciar la MAC-AD
 
 Compare el sistema deploy100+X con el sistema deploy200+X
 
-
+<p><br><a href="sat">volver</a></p>
 
