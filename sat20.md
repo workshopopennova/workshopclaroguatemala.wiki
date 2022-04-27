@@ -97,7 +97,7 @@ Nos aseguramos que se encuentren habilitados los repositorios de
 <br>Red Hat Enterprise Linux 8 for x86_64 - BaseOS RPMs 8
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2768.png?raw=true">
 
-Con los repositorio habilitados, publicamos una nueva version del CV
+Con los repositorios habilitados, publicamos una nueva version del CV
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2769.png?raw=true">
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2770.png?raw=true">
 
@@ -111,7 +111,7 @@ Con el ENV y el CV creado podemos realizar un despliegue customizado de un siste
 
 Para iniciar el despliegue de un sistema RHEL de forma manual, necesitamos un parametro unico que servira para la creacion del perfil e imagen de aprovisionamiento, en este ejemplo usaremos la MAC-ADDRESS de una VM disponible
 
-Para iniciar el despliegue, usaremos la VM deploy100+X, para acceder a esta VM primero debemos agregar en el sistema cliente donde se ejecuta la VPN el nombre <strong>vcenter.opennova.pe</strong> asociado a la ip <strong>192.168.0.122</strong> donde ingresaremos:
+Para iniciar el despliegue, usaremos la VM deploy100+X, para acceder a esta VM primero debemos agregar en el sistema cliente donde se ejecuta la VPN el nombre <strong>vcenter.opennova.pe</strong> asociado a la ip <strong>192.168.10.122</strong> donde ingresaremos:
 
 <br>https://vcenter.opennova.pe/
 <br>Cliente HTML
