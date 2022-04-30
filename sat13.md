@@ -192,7 +192,9 @@ tmpfs                                         1.2G     0  1.2G   0% /run/user/0
 
 <h3><br><strong>## Integracion de Satellite con IDM</strong></h3>
 Para integrar el servidor Satellite con la solucion de identidades de Red Hat, el instructor debera habilitar una llave de registro con el nombre de su servidor, solicitar a su instructor una clave de 1 uso
-| IDM|
+
+### **Turno Mañana**
+| IDM |
 | --- | 
 |  Host name: server01.opennova.pe|
 |  Random password: 3Cz9t6H4HFXtnbfBjr7GFkM|
