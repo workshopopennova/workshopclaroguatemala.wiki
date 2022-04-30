@@ -38,3 +38,5 @@ Manual de procedimientos del workshop de la solución Red Hat Satellite versión
 <br><a href="sat19">- Gestión de Políticas de Seguridad Openscap</a>
 <h3> Sesión 07
 <br><a href="sat20">- Gestión de aprovisionamiento</a>
+<h3> Sesión 08
+<br><a href="sat13">- Gestion de operaciones y mantenimiento de Satellite</a>
