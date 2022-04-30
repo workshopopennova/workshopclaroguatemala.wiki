@@ -132,7 +132,7 @@ tmpfs                                         1.2G     0  1.2G   0% /run/user/0
   var_opt_rh_rh_postgresql12 vg_01 -wi-ao----  20.00g                               
 ```
 
-AAmpliamos en 10G adicional la particion /var/lib/pulp
+Ampliamos en 10G adicional la particion /var/lib/pulp
 ```
 # lvresize -L +10G /dev/vg_01/var_lib_pulp
   Size of logical volume vg_01/var_lib_pulp changed from 230.00 GiB (58880 extents) to 240.00 GiB (61440 extents).
