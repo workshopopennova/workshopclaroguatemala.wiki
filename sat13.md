@@ -291,6 +291,8 @@ satellite-maintain service restart
 
 Reingresar al servidor satellite con el usuario admin y en la seccion de usuarios, crear un usuario satellite del tipo EXTERNAL, no es necesario ingresar una constraseña porque el IDM las gestiona.
 
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2701.png?raw=true"></p>
+
 Puede editar el usuario para que sea administrador de la plataforma.
 
 En caso de tener problemas con la autenticacion, validar que la hora del serverX sea correcta, en caso de no estar sincronizado forzarlo con el comando
