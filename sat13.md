@@ -26,15 +26,15 @@
 
 Para respaldar el sistema, usamos el comando foreman-maintain backup, por temas de laboratorio usamos el comando de bakcup sin respaldar los datos de pulp, estos datos ocupan mucho espacio, por ello para temas de laboratorio usamos la directiva --skip-pupl-content
 
-<br>`# mkdir /var/satellite-backup`
-<br>`# foreman-maintain backup offline --skip-pulp-content /var/satellite-backup/`
+<br>`# mkdir /satellite-backup`
+<br>`# foreman-maintain backup offline --skip-pulp-content /satellite-backup/`
 
 En caso hagamos un backup full y luego deseamos crear respaldos incrementales sobre ese backup full usamos
 
-<br>`# satellite-maintain backup offline --incremental /var/satellite-backup/<full_backup>  /var/satellite-backup`
+<br>`# satellite-maintain backup offline --incremental /satellite-backup/<full_backup>  /satellite-backup`
 
 Podemos crear algunos usuarios o registros en la plataforma de Satellite y ejecutar un respaldo, luego borrar el registro o usuario y ejecutar un restore con
-<br>`# satellite-maintain restore -w restore-installer-reset,pulp-migrate /var/backup_directory/full_backup`
+<br>`# satellite-maintain restore -w restore-installer-reset,pulp-migrate /satellite-backup/<full_backup>`
 
 En caso de alertas de error, pueden omitirse ya que los backup y restores son parciales por la directiva --skip-pulp-content, ignore esos errores y recuerde que en un ambiente de produccion el respaldo de pulp si esta presente.
 
