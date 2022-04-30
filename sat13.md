@@ -197,7 +197,6 @@ Para integrar el servidor Satellite con la solucion de identidades de Red Hat, e
   Random password: 3Cz9t6H4HFXtnbfBjr7GFkM
   Host name: server02.opennova.pe
   Random password: 1Ttp3RWBOboOtaNbPcD5phY
-
 ```
 
 En el servidor Satellite, instalar el cliente idm
