@@ -259,10 +259,47 @@ Is this ok [y/d/N]: y
 
 Registrar el cliente idm con el siguiente comando, reemplazando la contraseña por la clave compartida por el instructor
 ```
-# ipa-client-install --password <CLAVE> --server=serverX.opennov.pe --domain=opennova.pe --mkhomedir
+# ipa-client-install --password <CLAVE> --server=idm.opennova.pe --domain=opennova.pe --mkhomedir --no-ntp
+Autodiscovery of servers for failover cannot work with this configuration.
+If you proceed with the installation, services will be configured to always access the discovered server for all operations and will not fail over to other servers in case of failure.
+Proceed with fixed values and no DNS discovery? [no]: yes
+Client hostname: server02.opennova.pe
+Realm: OPENNOVA.PE
+DNS Domain: opennova.pe
+IPA Server: idm.opennova.pe
+BaseDN: dc=opennova,dc=pe
+
+Continue to configure the system with these values? [no]: yes
+Skipping synchronizing time with NTP server.
+Do you want to download the CA cert from http://idm.opennova.pe/ipa/config/ca.crt ?
+(this is INSECURE) [no]: yes
+
+Client configuration complete.
+The ipa-client-install command was successful
+```
+
+Con el serverX registrado, procedemos a configurar satellite para integrarse al IDM
+
+```
 satellite-installer --foreman-ipa-authentication=true
+
+Reiniciar los servicios de Satellite
+```
 satellite-maintain service restart
 ```
+
+Reingresar al servidor satellite con el usuario admin y en la seccion de usuarios, crear un usuario satellite del tipo EXTERNAL, no es necesario ingresar una constraseña porque el IDM las gestiona.
+
+Puede editar el usuario para que sea administrador de la plataforma.
+
+En caso de tener problemas con la autenticacion, validar que la hora del serverX sea correcta, en caso de no estar sincronizado forzarlo con el comando
+```
+# chronyd -q 'server 192.168.10.120 iburst'
+```
+
+
+
+
 
 
 
