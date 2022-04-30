@@ -30,7 +30,7 @@ Para respaldar el sistema, usamos el comando foreman-maintain backup, por temas 
 
 En caso hagamos un backup full y luego deseamos crear respaldos incrementales sobre ese backup full usamos
 
-<br>`# satellite-maintain backup offline --incremental /var/backup_directory/full_backup  /var/backup_directory`
+<br>`# satellite-maintain backup offline --incremental /var/backup_directory/<full_backup>  /var/satellite-backup`
 
 Podemos crear algunos usuarios o registros en la plataforma de Satellite y ejecutar un respaldo, luego borrar el registro o usuario y ejecutar un restore con
 <br>`# satellite-maintain restore -w restore-installer-reset,pulp-migrate /var/backup_directory/full_backup`
