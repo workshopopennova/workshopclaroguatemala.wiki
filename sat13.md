@@ -42,59 +42,55 @@ En caso de alertas de error, pueden omitirse ya que los backup y restores son pa
 
 Muchas veces, los discos del sistema se quedan sin espacio disponible, en estos casos podemos ampliarlos de forma dinamica en linea ya que usan el sistema LVM, para ellos necesitamos usar el comando fdisk con algun disco lire y particionarlo, en este ejemplo usamos el disco sdb
 
-<br>`# fdisk /dev/sdb`
-<br>`Partition type:`
-<br>`   p   primary (0 primary, 0 extended, 4 free)`
-<br>`   e   extended`
-<br>`Select (default p): p`
-<br>`Partition number (1-4, default 1): 1`
-<br>`First sector (2048-209715199, default 2048):`
-<br>`Using default value 2048`
-<br>`Last sector, +sectors or +size{K,M,G} (2048-209715199, default 209715199):`
-<br>`Using default value 209715199`
-<br>`Partition 1 of type Linux and of size 100 GiB is set`
-<br>`Command (m for help): w`
+Primero verificamos el espacio libre en el VG destinado a Satellite
+```
+# vgs
+  VG    #PV #LV #SN Attr   VSize    VFree
+  vg_00   1   9   0 wz--n-   88.00g    4.00m
+  vg_01   1   3   0 wz--n- <256.00g 1020.00m
+```
 
-Una vez particionado el disco, lo mapeamos como pv
-<br>`# pvcreate /dev/sdb1`
+Usamos el disco SDC libre
+```
+# fdisk /dev/sdc
+Welcome to fdisk (util-linux 2.23.2).
 
-Agregamos el PV al VG rhel
-<br>`# vgextend rhel /dev/sdb1`
+Changes will remain in memory only, until you decide to write them.
+Be careful before using the write command.
 
-Con el comando anterior extendemos la capacidad del VG y podemos agregar espacional a los volumenes, por ejemplo ampliamos en 10GB el volumen /var de 20GB a 30GB
-<br>`# lvresize -L +10G /dev/rhel/var`
+Device does not contain a recognized partition table
+Building a new DOS disklabel with disk identifier 0xd0630079.
 
-Aplicamos el cambio en el filesystem con
-<br>`# xfs_growfs /dev/rhel/var`
+Command (m for help): n
+Partition type:
+   p   primary (0 primary, 0 extended, 4 free)
+   e   extended
+Select (default p): p
+Partition number (1-4, default 1): 1
+First sector (2048-41943039, default 2048): 2048
+Last sector, +sectors or +size{K,M,G} (2048-41943039, default 41943039): 41943039
+Partition 1 of type Linux and of size 20 GiB is set
 
-Finalmente validamos el nuevo espacio con
-<br>`# df -h`
+Command (m for help): w
+The partition table has been altered!
 
-<h3><br><strong>## Gestión de actualizaciones de un sistema cliente</strong></h3>
+Calling ioctl() to re-read partition table.
+Syncing disks.
+```
 
-Validamos la cantidad de erratas descubiertas en el servidor, tome nota de estos datos
-<br>`# yum list-security`
+Creamos el PV y lo agregamos al VG
+```
+# pvcreate /dev/sdc1
+  Physical volume "/dev/sdc1" successfully created.
+# vgextend vg_01 /dev/sdc1
+  Volume group "vg_01" successfully extended
+# vgs
+  VG    #PV #LV #SN Attr   VSize   VFree
+  vg_00   1   9   0 wz--n-  88.00g  4.00m
+  vg_01   2   3   0 wz--n- 275.99g 20.99g
+```
 
-Si queremos validar el detalle de esas actualizaciones usamos
-<br>`# yum list-security info`
 
-Seleccionamos una actualizacion del tipo bugfix para corregirlas
-<br>`# yum update --advisory=RHBA-2020:3009`
-
-Vuelva a validar la cantidad de erratas descubiertas en el servidor y compare con el dato anterior
-<br>`# yum list-security`
-
-Este mismo procedimiento puede ser realizado con la interface gráfica, logueese en la plataforma y en Hosts de contenido busque su sistema cliente
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1601.png?raw=true"></p>
-
-En el TAB de Errata busque una actualización que considere critica para el sistema, tome nota del codigo
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1602.png?raw=true"></p>
-
-Seleccione la actualización y aplíquela
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1603.png?raw=true"></p>
-
-Espere que que termine de actualizarse, vuelva a examinar el servidor y busque si la actualizacion aun esta por aplicar
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat1604.png?raw=true"></p>
 
 
 
