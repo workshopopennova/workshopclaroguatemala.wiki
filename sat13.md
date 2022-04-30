@@ -187,32 +187,170 @@ tmpfs                                         1.2G     0  1.2G   0% /run/user/0
   var_lib_pulp               vg_01 -wi-ao---- 240.00g                               
   var_lib_qpidd              vg_01 -wi-ao----   5.00g                               
   var_opt_rh_rh_postgresql12 vg_01 -wi-ao----  20.00g                               
-
 ```
 
 
+<h3><br><strong>## Integracion de Satellite con IDM</strong></h3>
+Para integrar el servidor Satellite con la solucion de identidades de Red Hat, el instructor debera habilitar una llave de registro con el nombre de su servidor, solicitar a su instructor una clave de 1 uso
+```
+---------------------------------
+Added host "server01.opennova.pe"
+---------------------------------
+  Host name: server01.opennova.pe
+  Random password: 3Cz9t6H4HFXtnbfBjr7GFkM
+  Password: True
+  Keytab: False
+  Managed by: server01.opennova.pe
+---------------------------------
+Added host "server02.opennova.pe"
+---------------------------------
+  Host name: server02.opennova.pe
+  Random password: 1Ttp3RWBOboOtaNbPcD5phY
+  Password: True
+  Keytab: False
+  Managed by: server02.opennova.pe
+---------------------------------
+Added host "server03.opennova.pe"
+---------------------------------
+  Host name: server03.opennova.pe
+  Random password: 6MtKke9T2Zl1VrzgEiMxBKn
+  Password: True
+  Keytab: False
+  Managed by: server03.opennova.pe
+---------------------------------
+Added host "server04.opennova.pe"
+---------------------------------
+  Host name: server04.opennova.pe
+  Random password: 0HzQ3Ufz8u41evirl7Le8ky
+  Password: True
+  Keytab: False
+  Managed by: server04.opennova.pe
+---------------------------------
+Added host "server05.opennova.pe"
+---------------------------------
+  Host name: server05.opennova.pe
+  Random password: 8ZcPGA0KMzmsRiDZF91MGUf
+  Password: True
+  Keytab: False
+  Managed by: server05.opennova.pe
+---------------------------------
+Added host "server06.opennova.pe"
+---------------------------------
+  Host name: server06.opennova.pe
+  Random password: 2Wgs04LXNbbAIKUhT9jBmlz
+  Password: True
+  Keytab: False
+  Managed by: server06.opennova.pe
+---------------------------------
+Added host "server07.opennova.pe"
+---------------------------------
+  Host name: server07.opennova.pe
+  Random password: 4VxfKAkTrCdhAZfo2FPZbQS
+  Password: True
+  Keytab: False
+  Managed by: server07.opennova.pe
+---------------------------------
+Added host "server08.opennova.pe"
+---------------------------------
+  Host name: server08.opennova.pe
+  Random password: 8XrEzw0YuNrybGudJuAeEon
+  Password: True
+  Keytab: False
+  Managed by: server08.opennova.pe
+---------------------------------
+Added host "server09.opennova.pe"
+---------------------------------
+  Host name: server09.opennova.pe
+  Random password: 2IyBqB3sSTNJgFNOZ2yCplZ
+  Password: True
+  Keytab: False
+  Managed by: server09.opennova.pe
+---------------------------------
+Added host "server10.opennova.pe"
+---------------------------------
+  Host name: server10.opennova.pe
+  Random password: 6Emw1xskR4I4QlSSypPvZsa
+  Password: True
+  Keytab: False
+  Managed by: server10.opennova.pe
+---------------------------------
+Added host "server11.opennova.pe"
+---------------------------------
+  Host name: server11.opennova.pe
+  Random password: 5QrMvmMRGY1w0QmqDLYWh6w
+  Password: True
+  Keytab: False
+  Managed by: server11.opennova.pe
+---------------------------------
+Added host "server12.opennova.pe"
+---------------------------------
+  Host name: server12.opennova.pe
+  Random password: 7MaECCOuFHPuNHwDZt1AEYA
+  Password: True
+  Keytab: False
+  Managed by: server12.opennova.pe
+---------------------------------
+Added host "server13.opennova.pe"
+---------------------------------
+  Host name: server13.opennova.pe
+  Random password: 9Ti7jweCDFqXXlx0FhZAN6V
+  Password: True
+  Keytab: False
+  Managed by: server13.opennova.pe
+---------------------------------
+Added host "server14.opennova.pe"
+---------------------------------
+  Host name: server14.opennova.pe
+  Random password: 7EfjosXVSTD2lI7Mdk83St3
+  Password: True
+  Keytab: False
+  Managed by: server14.opennova.pe
+---------------------------------
+Added host "server15.opennova.pe"
+---------------------------------
+  Host name: server15.opennova.pe
+  Random password: 1YvUbKcxY3TBgQcDyiSoTei
+  Password: True
+  Keytab: False
+  Managed by: server15.opennova.pe
+```
+
+En el servidor Satellite, instalar el cliente idm
+```
+# satellite-maintain packages install ipa-client
+Running preparation steps required to run the next scenarios
+================================================================================
+Check if tooling for package locking is installed:                    [OK]
+--------------------------------------------------------------------------------
 
 
+Running install packages in unlocked session
+================================================================================
+Confirm installer run is allowed:
 
+WARNING: This script runs satellite-installer after the yum execution
+to ensure the Satellite is in a consistent state.
+As a result some of your services may be restarted.
 
+Do you want to proceed?, [y(yes), q(quit)] y
 
-<h3><br><strong>Ejercicio propuesto 01:</strong></h3>
-Crear un usuario nuevo llamado UserX para luego realizar un procedimiento de backup full.
-Eliminar el UserX
-Restaurar el sistema a partir del backup-full realizado en pasos previos
-Validar la infraestructura
+Transaction Summary
+================================================================================
+Install  1 Package (+79 Dependent packages)
 
-<br><h3><strong>Ejercicio propuesto 02:(OPCIONAL)</strong></h3>
-El desarrollador de la pagina web requiere gestionar el contenido del portal, por ello le pide instalar el siguiente RPM desde el servidor FTP del salón, instalelo con el comando:
-<br>`# yum install git-2.18.2-1.el8_1.x86_64`
+Total download size: 23 M
+Installed size: 76 M
+Is this ok [y/d/N]: y
 
-Por linea de comandos intente hacer un análisis y proponga la actualización de ser necesario
+```
 
-<br><h3><strong>Ejercicio prepuesto 03(OPCIONAL):</strong></h3>
-El mismo desarrallador ahora requiere contar con librerías del navegador firefox, por ello le pide instalar el paquete desde el recurso FTP con el comando
-<br>`# yum install firefox-68.6.0-1.el8_1.x86_64`
+Registrar el cliente idm con el siguiente comando, reemplazando la contraseña por la clave compartida por el instructor
+```
+# ipa-client-install --password <CLAVE> --server=serverX.opennov.pe --domain=opennova.pe --mkhomedir
+satellite-installer --foreman-ipa-authentication=true
+satellite-maintain service restart
+```
 
-Por interface gráfica intente hacer un análisis y proponga la actualización de ser necesario
 
 
 
