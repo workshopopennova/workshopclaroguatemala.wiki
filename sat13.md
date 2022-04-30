@@ -192,12 +192,39 @@ tmpfs                                         1.2G     0  1.2G   0% /run/user/0
 
 <h3><br><strong>## Integracion de Satellite con IDM</strong></h3>
 Para integrar el servidor Satellite con la solucion de identidades de Red Hat, el instructor debera habilitar una llave de registro con el nombre de su servidor, solicitar a su instructor una clave de 1 uso
-```
-  Host name: server01.opennova.pe
-  Random password: 3Cz9t6H4HFXtnbfBjr7GFkM
-  Host name: server02.opennova.pe
-  Random password: 1Ttp3RWBOboOtaNbPcD5phY
-```
+| IDM|
+| --- | 
+|  Host name: server01.opennova.pe|
+|  Random password: 3Cz9t6H4HFXtnbfBjr7GFkM|
+|  Host name: server02.opennova.pe|
+|  Random password: 1Ttp3RWBOboOtaNbPcD5phY|
+|  Host name: server03.opennova.pe|
+|  Random password: 6MtKke9T2Zl1VrzgEiMxBKn|
+|  Host name: server04.opennova.pe|
+|  Random password: 0HzQ3Ufz8u41evirl7Le8ky|
+|  Host name: server05.opennova.pe|
+|  Random password: 8ZcPGA0KMzmsRiDZF91MGUf|
+|  Host name: server06.opennova.pe|
+|  Random password: 2Wgs04LXNbbAIKUhT9jBmlz|
+|  Host name: server07.opennova.pe|
+|  Random password: 4VxfKAkTrCdhAZfo2FPZbQS|
+|  Host name: server08.opennova.pe|
+|  Random password: 8XrEzw0YuNrybGudJuAeEon|
+|  Host name: server09.opennova.pe|
+|  Random password: 2IyBqB3sSTNJgFNOZ2yCplZ|
+|  Host name: server10.opennova.pe|
+|  Random password: 6Emw1xskR4I4QlSSypPvZsa|
+|  Host name: server11.opennova.pe|
+|  Random password: 5QrMvmMRGY1w0QmqDLYWh6w|
+|  Host name: server12.opennova.pe|
+|  Random password: 7MaECCOuFHPuNHwDZt1AEYA|
+|  Host name: server13.opennova.pe|
+|  Random password: 9Ti7jweCDFqXXlx0FhZAN6V|
+|  Host name: server14.opennova.pe|
+|  Random password: 7EfjosXVSTD2lI7Mdk83St3|
+|  Host name: server15.opennova.pe|
+|  Random password: 1YvUbKcxY3TBgQcDyiSoTei|
+
 
 En el servidor Satellite, instalar el cliente idm
 ```
