@@ -282,6 +282,7 @@ Con el serverX registrado, procedemos a configurar satellite para integrarse al 
 
 ```
 satellite-installer --foreman-ipa-authentication=true
+```
 
 Reiniciar los servicios de Satellite
 ```
