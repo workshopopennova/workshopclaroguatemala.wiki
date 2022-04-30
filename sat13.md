@@ -291,11 +291,17 @@ satellite-maintain service restart
 
 Reingresar al servidor satellite con el usuario admin y en la seccion de usuarios, crear un usuario satellite del tipo EXTERNAL, no es necesario ingresar una constraseña porque el IDM las gestiona.
 
-<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2701.png?raw=true"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2707.png?raw=true"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2708.png?raw=true"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2709.png?raw=true"></p>
 
 Puede editar el usuario para que sea administrador de la plataforma.
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2710.png?raw=true"></p>
 
-En caso de tener problemas con la autenticacion, validar que la hora del serverX sea correcta, en caso de no estar sincronizado forzarlo con el comando
+Inicie sesion con el usuario satellite y la clave <strong>RedHat123$</strong>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2711.png?raw=true"></p>
+
+En caso de tener problemas con la autenticacion, validar que la hora del serverX sea correcta, en caso de no estar sincronizado forzarlo con el comando:
 ```
 # chronyd -q 'server 192.168.10.120 iburst'
 ```
