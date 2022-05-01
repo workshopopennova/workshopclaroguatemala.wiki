@@ -199,6 +199,33 @@ En caso de perder la clave de administrador, podemos formzar un cambio con el si
 Esto generara una clave de admin provisional para el acceso al sistema y cambiarla a una clave deseada por el administrador
 <p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2812.png?raw=true"></p>
 
+<h3><br><strong>## Actualizacion de manifiesto</strong></h3>
+Si ingresa a la seccion de CONTENIDO > SUSCRIPCIONES podra ver que las suscripciones se encuentran vencidas
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2813.png?raw=true"></p>
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2814.png?raw=true"></p>
+
+Debera descargar de la ruta ftp://192.168.10.124/manifiestos/ el nuevo manifiesto NEW_DEFAULT y lo importamos a la plataforma
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2815.png?raw=true"></p>
+
+Seleccionamos el nuevo manifiesto
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2816.png?raw=true"></p>
+
+El manifiesto debera importarse
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2817.png?raw=true"></p>
+
+En caso de obtener algun error al importar el nuevo manifiesto, puede forzar el borrado del manifiesto antiguo con el comando
+```
+# hammer subscription delete-manifest --organization Aplicaciones
+[...........................................................................] [100%]
+# hammer subscription delete-manifest --organization Cajeros
+[...........................................................................] [100%]
+# hammer subscription delete-manifest --organization 'Default Organization'
+[...........................................................................] [100%]
+```
+
+Vovemos a intentar la recarga del nuevo manifiesto y validamos la nueva fecha de vencimiento
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2818.png?raw=true"></p>
+
 
 <h3><br><strong>## Integracion de Satellite con IDM</strong></h3>
 Para integrar el servidor Satellite con la solucion de identidades de Red Hat, el instructor debera habilitar una llave de registro con el nombre de su servidor, solicitar a su instructor una clave de 1 uso
