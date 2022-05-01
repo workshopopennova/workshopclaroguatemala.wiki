@@ -306,9 +306,10 @@ En caso de tener problemas con la autenticacion, validar que la hora del serverX
 # chronyd -q 'server 192.168.10.120 iburst'
 ```
 
-<h3><br><strong>Resetear clave de admin</strong></h3>
+<h3><br><strong>## Resetear clave de admin</strong></h3>
 En caso de perder la clave de administrador, podemos formzar un cambio con el siguiente procedimiento:
-<br>`# foreman-rake permissions:reset`
+
+<br><strong># foreman-rake permissions:reset</strong>
 
 
 Esto generara una clave de admin provisional para el acceso al sistema
