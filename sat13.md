@@ -17,6 +17,8 @@
 <br><strong>- Respaldo de la plataforma</strong>
 <br><strong>- Restauracion de la plataforma</strong>
 <br><strong>- Ampliando discos</strong>
+<br><strong>- Recuperar clave de adminisrador</strong>
+<br><strong>- Integracion con IDM</strong>
 </p>
 
 <strong>Requisitos:</strong>
