@@ -311,8 +311,7 @@ En caso de perder la clave de administrador, podemos formzar un cambio con el si
 
 <br><strong># foreman-rake permissions:reset</strong>
 
-
-Esto generara una clave de admin provisional para el acceso al sistema
+Esto generara una clave de admin provisional para el acceso al sistema y cambiarla a una clave deseada por el administrador
 
 
 
