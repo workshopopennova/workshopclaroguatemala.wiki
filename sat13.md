@@ -18,6 +18,7 @@
 <br><strong>- Restauracion de la plataforma</strong>
 <br><strong>- Ampliando discos</strong>
 <br><strong>- Recuperar clave de adminisrador</strong>
+<br><strong>- Actualizacion de manifiestos</strong>
 <br><strong>- Integracion con IDM</strong>
 </p>
 
@@ -343,5 +344,43 @@ En caso de tener problemas con la autenticacion, validar que la hora del serverX
 # chronyd -q 'server 192.168.10.120 iburst'
 ```
 
+<h3><br><strong>## Laboratorio de la unidad</strong></h3>
+<br><strong>Backup/Restore</strong>
+<br>Cree un usuario userX en su plataforma Satellite
+<br>Realice un respaldo full de su plataforma en la ruta /backup-satellite
+<br>Realice un respaldo incremental usando el backup-full del paso anterior
+<br>Borre el usuario userX
+<br>Restaure la plataforma y verifique que el usuario userX fue restaurado
+<br>
+<br><strong>Ampliacion de discos</strong>
+<br>Usando el disco SDC en blanco en su sistema operativo, amplie el volumen /var/lib/pulp en 10GB adicionales
+<br>
+<br><strong>Reset password</strong>
+<br>Asumiendo que desconoce la clave de admin, realice el procedimiento de cambio de clave
+<br>
+<br><strong>Actualizacion de manifiesto</strong>
+<br>Verifique la vigencia del manifiesto de la organizacion default
+<br>Actualice el manifiesto a uno nuevo proporcionado por el instructor en la ruta ftp://192.168.10.124/manifiestos
+<br>
+<br><strong>Integracion con IDM</strong>
+<br>Integre su plataforma satellite con el servidor idm
+<br>Cree el usuario satellite del tipo proveedor externo
+<br>Aplique el rol de administrador al usuario satellite
+<br>La contraseña del usuario satellite es <strong>RedHat123$</strong>
+<br>En caso no poder registrar el sistema con la clave proporcionada por el instructor, solicite una nueva
+
+
+
+
+
+
+<strong>Laboratorios:</strong>
+<br><strong>- Respaldo de la plataforma</strong>
+<br><strong>- Restauracion de la plataforma</strong>
+<br><strong>- Ampliando discos</strong>
+<br><strong>- Recuperar clave de adminisrador</strong>
+<br><strong>- Actualizacion de manifiestos</strong>
+<br><strong>- Integracion con IDM</strong>
+</p>
 
 <p><br><a href="sat">volver</a></p>
