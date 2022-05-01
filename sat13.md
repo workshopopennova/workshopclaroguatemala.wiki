@@ -308,9 +308,7 @@ En caso de tener problemas con la autenticacion, validar que la hora del serverX
 
 <h3><br><strong>## Resetear clave de admin</strong></h3>
 En caso de perder la clave de administrador, podemos formzar un cambio con el siguiente procedimiento:
-```
-# foreman-rake permissions:reset
-```
+<br>`# foreman-rake permissions:reset`
 
 
 Esto generara una clave de admin provisional para el acceso al sistema
