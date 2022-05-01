@@ -189,6 +189,14 @@ tmpfs                                         1.2G     0  1.2G   0% /run/user/0
   var_opt_rh_rh_postgresql12 vg_01 -wi-ao----  20.00g                               
 ```
 
+<h3><br><strong>## Resetear clave de admin</strong></h3>
+En caso de perder la clave de administrador, podemos formzar un cambio con el siguiente procedimiento:
+
+<br><strong># foreman-rake permissions:reset</strong>
+
+Esto generara una clave de admin provisional para el acceso al sistema y cambiarla a una clave deseada por el administrador
+<p align="left"><img src="https://github.com/workshopopennova/tecnologiasredhat/blob/master/images/sat/2812.png?raw=true"></p>
+
 
 <h3><br><strong>## Integracion de Satellite con IDM</strong></h3>
 Para integrar el servidor Satellite con la solucion de identidades de Red Hat, el instructor debera habilitar una llave de registro con el nombre de su servidor, solicitar a su instructor una clave de 1 uso
@@ -305,14 +313,6 @@ En caso de tener problemas con la autenticacion, validar que la hora del serverX
 ```
 # chronyd -q 'server 192.168.10.120 iburst'
 ```
-
-<h3><br><strong>## Resetear clave de admin</strong></h3>
-En caso de perder la clave de administrador, podemos formzar un cambio con el siguiente procedimiento:
-
-<br><strong># foreman-rake permissions:reset</strong>
-
-Esto generara una clave de admin provisional para el acceso al sistema y cambiarla a una clave deseada por el administrador
-
 
 
 <p><br><a href="sat">volver</a></p>
