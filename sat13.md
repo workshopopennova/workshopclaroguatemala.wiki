@@ -370,17 +370,4 @@ En caso de tener problemas con la autenticacion, validar que la hora del serverX
 <br>En caso no poder registrar el sistema con la clave proporcionada por el instructor, solicite una nueva
 
 
-
-
-
-
-<strong>Laboratorios:</strong>
-<br><strong>- Respaldo de la plataforma</strong>
-<br><strong>- Restauracion de la plataforma</strong>
-<br><strong>- Ampliando discos</strong>
-<br><strong>- Recuperar clave de adminisrador</strong>
-<br><strong>- Actualizacion de manifiestos</strong>
-<br><strong>- Integracion con IDM</strong>
-</p>
-
 <p><br><a href="sat">volver</a></p>
