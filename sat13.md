@@ -237,7 +237,7 @@ Para integrar el servidor Satellite con la solucion de identidades de Red Hat, e
 |  Host name: server01.opennova.pe|
 |  Random password: 3Cz9t6H4HFXtnbfBjr7GFkM|
 |  Host name: server02.opennova.pe|
-|  Random password: 1Ttp3RWBOboOtaNbPcD5phY|
+|  Random password: 2Ti1hGMx2QwnMmzHwgkSKZt|
 |  Host name: server03.opennova.pe|
 |  Random password: 6MtKke9T2Zl1VrzgEiMxBKn|
 |  Host name: server04.opennova.pe|
