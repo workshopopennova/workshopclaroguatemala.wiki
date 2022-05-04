@@ -41,3 +41,52 @@
 
 - <a href="sat05">Apoyese en esta documentacion</a>
 
+4. Usuarios, grupos y roles
+
+- Crear una usuario con los siguiente datos:
+  - Login: appsuser
+  - Nombre: Administrador
+  - Apellido: Aplicaciones
+  - Correo: appsuser@redhat.com
+  - Autorizado por: INTERNAL
+  - Contraseña: redhat
+  - Verificar: redhat
+  - Habilitar al usuario como Administrador de Satellite.
+
+
+- Crear una grupo de usuarios con los siguiente datos:
+  - Nombre: apps_admins
+  - Asociar el usuario appsuser al grupo apps_admins
+  - Marcar al grupo como administrador
+
+
+-  Crear un rol con los siguiente datos:
+  - Nombre: Application Admins
+  - Ubicacion y Organizacion: Default Location, Default Organization
+  - Aplicar el filtro de access_dashboard
+  - Asociar el rol al usuario appsuser
+
+- Crear una usuario con los siguiente datos:
+  - Login: dbasuser
+  - Nombre: Administrador
+  - Apellido: Base de Datos
+  - Correo: dbasuser@redhat.com
+  - Autorizado por: INTERNAL
+  - Contraseña: redhat
+  - Verificar: redhat
+  - Habilitar al usuario como Administrador de Satellite.
+
+
+- Crear una grupo de usuarios con los siguiente datos:
+  - Nombre: dbas_admins
+  - Asociar el usuario dbasuser al grupo dbas_admins
+  - Marcar al grupo como administrador
+
+- Crear un rol con los siguiente datos:
+  - Nombre: Database Admins
+  - Ubicacion y Organizacion: Default Location, Default Organization
+  - Aplicar el filtro de access_dashboard
+  - Asociar el rol al usuario dbasuser 
+
+- <a href="sat06">Apoyese en esta documentacion</a>
+
