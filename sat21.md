@@ -90,3 +90,34 @@
 
 - <a href="sat06">Apoyese en esta documentacion</a>
 
+5. Repositorios
+
+- Importe los manifiestos new_aplicaciones y new_cajeros disponibles para las organizaciones Aplicaciones y Cajeros
+- Active los repositorios basicos de RHEL8 para la organizacion Aplicaciones
+- Sincronice los repositorios de la organizacion Aplicaciones
+- Active los repositorios basicos de RHEL7 para la organizacion Cajeros
+- Sincronice los repositorios de la organizacion Cajeros
+- <a href="sat601">Apoyese en esta documentacion</a>
+
+6. Gestion de ciclo de vida - Organizacion Aplicaciones
+
+- Cree un nuevo entorno de ciclo de vida que contengo lo siguiente: APP-DesarrolloX, APP-CertificacionX, APP-ProduccionX. Donde X es reemplazado por el numero de estación de cada asistente.
+
+- Cree una vista de contenido llamado APP-BaseX, con los repositorios basicos de RHEL8. Una vez publicado promuévalo a los ambientes APP-DesarrolloX, APP-CertificacionX y APP-ProduccionX.
+
+- Genere una llave de activación para realizar un registro del clienteX en RHEL8 de su laboratorio en su ambiente de produccion.
+
+7. Gestion de ciclo de vida - Organizacion Cajeros
+
+- Cree un nuevo entorno de ciclo de vida que contengo lo siguiente: CAJ-DesarrolloX, CAJ-CertificacionX, CAJ-ProduccionX. Donde X es reemplazado por el numero de estación de cada asistente.
+
+- Cree una vista de contenido llamado CAJ-BaseX, con los repositorios basicos de RHEL7. Una vez publicado promuévalo a los ambientes CAJ-DesarrolloX, CAJ-CertificacionX y CAJ-ProduccionX.
+
+- Genere una llave de activación para realizar un registro del nodeX en RHEL7 de su laboratorio en su ambiente de produccion.
+
+
+
+
+
+
+
