@@ -18,28 +18,26 @@
 - <a href="sat02">Apoyese en esta documentacion</a>
 
 3. Organizaciones y Ubicaciones
+- Crear una Organización con los siguiente datos:
+  - Nombre: Aplicaciones
+  - Label: apps
 
-Crear una Organización con los siguiente datos:
-Nombre: Aplicaciones
-Label: apps
+- Crear una Ubicación con los siguiente datos:
+  - Nombre: Panama
+  - Descripción: Sede Principal
 
-Crear una Ubicación con los siguiente datos:
-Nombre: Panama
-Descripción: Sede Principal
+- Asociar la Ubicación Panamá a la Organización Aplicaciones
 
-Asociar la Ubicación Panamá a la Organización Aplicaciones
+- Crear una Organización con los siguiente datos:
+  - Nombre: Cajeros
+  - Label: caj
+  - Descripción: 'Servidores de la Organización Cajeros'
 
-Apoyese en esta documentacion
+- Crear una Ubicación con los siguiente datos:
+  - Nombre: Lima
+  - Descripción: Sede Sucursal
 
-Crear una Organización con los siguiente datos:
-Nombre: Cajeros
-Label: caj
-Descripción: 'Servidores de la Organización Cajeros'
+- Asociar la Ubicación Lima a la Organización Cajeros
 
-Crear una Ubicación con los siguiente datos:
-Nombre: Lima
-Descripción: Sede Sucursal
-
-Asociar la Ubicación Lima a la Organización Cajeros
-<a href="sat05">Apoyese en esta documentacion</a>
+- <a href="sat05">Apoyese en esta documentacion</a>
 
