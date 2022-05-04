@@ -1,7 +1,7 @@
 <h1>Ejercicio de final de taller</h1>
 
-<p>
 <strong>Ejercicio propuesto</strong>
+
 1. Instalar Red Hat Satellite utilizando el procedimiento INSTALACIÓN OFFLINE
 - Utilizar el procedimiento indicado en la explicación.
 - Una vez finalizada la instalación logearse con el usuario: admin password: redhat
