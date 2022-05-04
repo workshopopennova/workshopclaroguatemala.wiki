@@ -117,7 +117,7 @@
 
 
 8. Importar en sus organizaciones el rol de ansible MOTD para setear el mensaje de bienvendia al iniciar sesion en sus equipos RHEL7 y RHEL8
-- <a href="sat16>Apoyese en esta documentacion</a>
+<br><a href="sat16>Apoyese en esta documentacion</a>
 
 
 
