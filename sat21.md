@@ -117,6 +117,46 @@
 
 
 
+    Con el contenido de ftp://192.168.10.124/ansible/playbook-workshop.yml crear una plantilla que contenga la siguiente información: Pista: Dentro del Tab Plantilla ingresar:
+
+    Plantilla De Trabajo|Nombre: Custom SSH Banner User X
+    En el editor: Copiar y pegar el contenido del playbook-workshop.yml
+
+Dentro del tab Entradas:
+
+    Agregar entrada
+
+Dentro del tab Entradas ingresar:
+
+    Template Input|Name: banner_var
+
+Dentro del tab Empleo ingresar:
+
+    Categoría de trabajo: Ansible Playbook
+    Provider Type: Ansible
+
+    Ejecutar la plantilla ansible en el cliente asignado y verificar que el banner ssh este correctamente configurado.
+
+    Importar el rol motd_X dentro de Red Hat Satellite, el cual deberá contener una variable con la siguiente información: Pista: En la seccion de Ansible Variable Details ingresar la siguiente información:
+
+    Clave De Busqueda|Clave: new_var
+    Ansible Role: motd_X
+
+En la seccion de Comportamiento predeterminado ingresar la siguiente información:
+
+    Clave De Busqueda|Anular: darle click a la casilla para activar.
+    Parameter Type: cadena
+    Valor Predeterminado: Bienvenido al Workshop Red Hat Satellite! creado por User X
+
+y darle click al botón enviar.
+
+    Editar el cliente asignado y seleccionar solamente su rol motd_X y ejecutar el rol respectivo.
+
+    Validar vía ejecución remota y terminal que el archivo /etc/motd contenga el valor de: Bienvenido al Workshop Red Hat Satellite! creado por User X
+
+
+
+
 
 
 
