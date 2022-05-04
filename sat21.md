@@ -17,8 +17,7 @@
 - Cambiar la contraseña del usuario admin por los 2 métodos: Con el uso de clave autogeneradas luego cambiarlo por la GUI y luego cambiarla indicando el password exacto que debe tener.
 - <a href="sat02">Apoyese en esta documentacion</a>
 
-<
-## 3. Crear una Organización y Ubicaciones utilizando la GUI
+3. Crear una Organización y Ubicaciones utilizando la GUI
 <br>**Crear una Organización con los siguiente datos:**
 <br>Nombre: **Aplicaciones**
 <br>Label: **apps**
@@ -30,7 +29,8 @@
 <br>
 - <a href="sat05">Apoyese en esta documentacion</a>
 <br>
-## 4. Crear una Organización y Ubicación utilizando la CLI hammer.
+
+4. Crear una Organización y Ubicación utilizando la CLI hammer.
 <br>**Crear una Organización con los siguiente datos:**
 <br>Nombre: **Cajeros**
 <br>Label: **caj**
