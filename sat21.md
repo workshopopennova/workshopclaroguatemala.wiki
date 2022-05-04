@@ -18,7 +18,7 @@
 - <a href="sat02">Apoyese en esta documentacion</a>
 
 <
-### <br>**3. Crear una Organización y Ubicaciones utilizando la GUI**
+###3. Crear una Organización y Ubicaciones utilizando la GUI**
 <br>**Crear una Organización con los siguiente datos:**
 <br>Nombre: **Aplicaciones**
 <br>Label: **apps**
