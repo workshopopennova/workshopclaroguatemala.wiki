@@ -17,9 +17,8 @@
 - Cambiar la contraseña del usuario admin por los 2 métodos: Con el uso de clave autogeneradas luego cambiarlo por la GUI y luego cambiarla indicando el password exacto que debe tener.
 - <a href="sat02">Apoyese en esta documentacion</a>
 
-<br>El siguiente laboratorio se realizara en el servidor Satellite instalado en el capitulo anterior
-<br>
-### <br>**1. Crear una Organización y Ubicaciones utilizando la GUI**
+<
+### <br>**3. Crear una Organización y Ubicaciones utilizando la GUI**
 <br>**Crear una Organización con los siguiente datos:**
 <br>Nombre: **Aplicaciones**
 <br>Label: **apps**
@@ -29,7 +28,9 @@
 <br>Descripción: **'Sede Principal'**
 <br>**Asociar la Ubicación Panamá a la Organización Aplicaciones**
 <br>
-### 2. Crear una Organización y Ubicación utilizando la CLI hammer.**
+- <a href="sat05">Apoyese en esta documentacion</a>
+<br>
+### 4. Crear una Organización y Ubicación utilizando la CLI hammer.**
 <br>**Crear una Organización con los siguiente datos:**
 <br>Nombre: **Cajeros**
 <br>Label: **caj**
@@ -40,3 +41,7 @@
 <br>Descripción: **'Sede Sucursal'**
 <br>
 <br>**Asociar la Ubicación Lima a la Organización Cajeros**
+<br>
+- <a href="sat05">Apoyese en esta documentacion</a>
+<br>
+
