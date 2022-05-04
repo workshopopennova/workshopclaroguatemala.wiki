@@ -117,7 +117,14 @@
 
 
 8. Importar en sus organizaciones el rol de ansible MOTD para setear el mensaje de bienvendia al iniciar sesion en sus equipos RHEL7 y RHEL8
-<br><a href="sat16>Apoyese en esta documentacion</a>
+
+9. Backup/Restore
+Cree un usuario userX en su plataforma Satellite
+Realice un respaldo full de su plataforma en la ruta /backup-satellite
+Realice un respaldo incremental usando el backup-full del paso anterior
+Borre el usuario userX
+Restaure la plataforma y verifique que el usuario userX fue restaurado 
+
 
 
 
