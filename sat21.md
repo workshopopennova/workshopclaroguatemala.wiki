@@ -27,7 +27,7 @@
 <br>Descripción: **'Sede Principal'**
 <br>**Asociar la Ubicación Panamá a la Organización Aplicaciones**
 <br>
-- <a href="sat05">Apoyese en esta documentacion</a>
+<a href="sat05">- Apoyese en esta documentacion</a>
 <br>
 
 4. Crear una Organización y Ubicación utilizando la CLI hammer.
@@ -42,6 +42,6 @@
 <br>
 <br>**Asociar la Ubicación Lima a la Organización Cajeros**
 <br>
-- <a href="sat05">Apoyese en esta documentacion</a>
+<a href="sat05">- Apoyese en esta documentacion</a>
 <br>
 
