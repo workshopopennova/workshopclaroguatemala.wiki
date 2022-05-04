@@ -6,7 +6,7 @@
 - Utilizar el procedimiento indicado en la explicación.
 - Una vez finalizada la instalación logearse con el usuario: admin password: redhat
 - Post-instalación instalar el paquete bind-utils
-- <a href="sat02">- Apoyese en esta documentacion</a>
+- <a href="sat02">Apoyese en esta documentacion</a>
 2. Configurar el cliente hammer
 - Configurar hammer para que utilice sesiones :use_sessions:
 - Logearse al satellite por la herramienta hammer utilizando hammer auth login basic
@@ -15,4 +15,4 @@
 - Utilizar satellite-maintain service para listar, ver el estado y reiniciar los servicios de satellite.
 - Configurar un mensaje de inicio de sesión que diga la frase: "Red Hat Satellite Claro"
 - Cambiar la contraseña del usuario admin por los 2 métodos: Con el uso de clave autogeneradas luego cambiarlo por la GUI y luego cambiarla indicando el password exacto que debe tener.
-- <a href="sat02">- Apoyese en esta documentacion</a>
+- <a href="sat02">Apoyese en esta documentacion</a>
