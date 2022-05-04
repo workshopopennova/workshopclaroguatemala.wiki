@@ -116,9 +116,11 @@
 - Genere una llave de activación para realizar un registro del nodeX en RHEL7 de su laboratorio en su ambiente de produccion.
 
 
-8. Importar en sus organizaciones el rol de ansible MOTD para setear el mensaje de bienvendia al iniciar sesion en sus equipos RHEL7 y RHEL8
+8. Actualice sus sist4emas RHEL8 y RHEL7 usando su servidor Satellite
 
-9. Backup/Restore
+9. Importar en sus organizaciones el rol de ansible MOTD para setear el mensaje de bienvendia al iniciar sesion en sus equipos RHEL7 y RHEL8
+
+10. Backup/Restore
 - Cree un usuario userX en su plataforma Satellite
 - Realice un respaldo full de su plataforma en la ruta /backup-satellite
 - Realice un respaldo incremental usando el backup-full del paso anterior
