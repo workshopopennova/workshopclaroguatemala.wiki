@@ -17,31 +17,29 @@
 - Cambiar la contraseña del usuario admin por los 2 métodos: Con el uso de clave autogeneradas luego cambiarlo por la GUI y luego cambiarla indicando el password exacto que debe tener.
 - <a href="sat02">Apoyese en esta documentacion</a>
 
-3. Crear una Organización y Ubicaciones utilizando la GUI
-<br>**Crear una Organización con los siguiente datos:**
-<br>Nombre: **Aplicaciones**
-<br>Label: **apps**
-<br>
-<br>**Crear una Ubicación con los siguiente datos:**
-<br>Nombre: **Panama**
-<br>Descripción: **'Sede Principal'**
-<br>**Asociar la Ubicación Panamá a la Organización Aplicaciones**
-<br>
-<a href="sat05">- Apoyese en esta documentacion</a>
-<br>
+3. Organizaciones y Ubicaciones
 
-4. Crear una Organización y Ubicación utilizando la CLI hammer.
-<br>**Crear una Organización con los siguiente datos:**
-<br>Nombre: **Cajeros**
-<br>Label: **caj**
-<br>Descripción: **'Servidores de la Organización Cajeros'** 
-<br>
-<br>**Crear una Ubicación con los siguiente datos:**
-<br>Nombre: **Lima** 
-<br>Descripción: **'Sede Sucursal'**
-<br>
-<br>**Asociar la Ubicación Lima a la Organización Cajeros**
-<br>
-<a href="sat05">- Apoyese en esta documentacion</a>
-<br>
+Crear una Organización con los siguiente datos:
+Nombre: Aplicaciones
+Label: apps
+
+Crear una Ubicación con los siguiente datos:
+Nombre: Panama
+Descripción: Sede Principal
+
+Asociar la Ubicación Panamá a la Organización Aplicaciones
+
+Apoyese en esta documentacion
+
+Crear una Organización con los siguiente datos:
+Nombre: Cajeros
+Label: caj
+Descripción: 'Servidores de la Organización Cajeros'
+
+Crear una Ubicación con los siguiente datos:
+Nombre: Lima
+Descripción: Sede Sucursal
+
+Asociar la Ubicación Lima a la Organización Cajeros
+<a href="sat05">Apoyese en esta documentacion</a>
 
