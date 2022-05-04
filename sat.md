@@ -40,3 +40,5 @@ Manual de procedimientos del workshop de la solución Red Hat Satellite versión
 <br><a href="sat20">- Gestión de aprovisionamiento</a>
 <h3> Sesión 08
 <br><a href="sat13">- Gestion de operaciones y mantenimiento de Satellite</a>
+<h3> Sesión 09
+<br><a href="sat21">- Ejercico de final de taller</a>
