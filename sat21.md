@@ -107,6 +107,8 @@
 
 - Genere una llave de activación para realizar un registro del clienteX en RHEL8 de su laboratorio en su ambiente de produccion.
 
+- <a href="sat09">Apoyese en esta documentacion</a>
+
 7. Gestion de ciclo de vida - Organizacion Cajeros
 
 - Cree un nuevo entorno de ciclo de vida que contengo lo siguiente: CAJ-DesarrolloX, CAJ-CertificacionX, CAJ-ProduccionX. Donde X es reemplazado por el numero de estación de cada asistente.
@@ -115,17 +117,23 @@
 
 - Genere una llave de activación para realizar un registro del nodeX en RHEL7 de su laboratorio en su ambiente de produccion.
 
+- <a href="sat09">Apoyese en esta documentacion</a>
+
 
 8. Actualice sus sist4emas RHEL8 y RHEL7 usando su servidor Satellite
+- <a href="sat701">Apoyese en esta documentacion</a>
+- <a href="sat702">Apoyese en esta documentacion</a>
 
-9. Importar en sus organizaciones el rol de ansible MOTD para setear el mensaje de bienvendia al iniciar sesion en sus equipos RHEL7 y RHEL8
+9. (Opcional)Importar en sus organizaciones el rol de ansible MOTD para setear el mensaje de bienvendia al iniciar sesion en sus equipos RHEL7 y RHEL8
+- <a href="sat16">Apoyese en esta documentacion</a>
 
 10. Backup/Restore
 - Cree un usuario userX en su plataforma Satellite
 - Realice un respaldo full de su plataforma en la ruta /backup-satellite
 - Realice un respaldo incremental usando el backup-full del paso anterior
 - Borre el usuario userX
-- Restaure la plataforma y verifique que el usuario userX fue restaurado 
+- Restaure la plataforma y verifique que el usuario userX fue restaurado
+- <a href="sat13">Apoyese en esta documentacion</a>
 
 
 
