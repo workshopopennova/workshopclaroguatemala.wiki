@@ -97,7 +97,7 @@
 - Sincronice los repositorios de la organizacion Aplicaciones
 - Active los repositorios basicos de RHEL7 para la organizacion Cajeros
 - Sincronice los repositorios de la organizacion Cajeros
-- <a href="sat601">Apoyese en esta documentacion</a>
+- <a href="sat0601">Apoyese en esta documentacion</a>
 
 6. Gestion de ciclo de vida - Organizacion Aplicaciones
 
